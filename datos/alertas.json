@@ -138,35 +138,6 @@
     ]
   },
   {
-    "id": "dengue-tolima-2026-s48",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Tolima",
-    "nivel": "alto",
-    "casos": 3650,
-    "esperado": 254,
-    "resumen": "2 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 254 casos (INS).",
-    "fecha_deteccion": "2026-11-24",
-    "municipios": [
-      "El Espinal",
-      "Ibagué"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTc3VHZRNHRYYWM1R0JjZnNZdG9WcEdQNjNTWGpSUDF3QXpaWmRzZi1GMzNvWVNFR2V6ZUt2NUtlWHd1N0lmMW1oTXh1bU1wR2FySk9UbHFuWEphdTlHcjBYMXExTHZUVDlIUUNMdGJTaHM0X29UcmtvMU92MnpWRzdzNXBwakZBX2c5b1BseVExYXRRVHZDbWZXQ0tSZXlHSjdmNVh5OTgzekVoS3d1MnB3X3dva3NxRmd4UTlhdmZEMmZpWnA0NVlfZUY0U0NCSjZxNzdn?oc=5",
-        "fecha": "2026-11-17"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlgtSzdOWmtLVUJhTTZlclU0ZU5feGk3aVVhLXpyVHhtRmxoVlpnaDRsdzNvalhMV0g5SEZEcDRZTjBrVGdyTzF3UjFyd2NQSEhMRGNPNEJVZGRyNU5NM3RFckpoalczbmsxd3NZa2xiUjJOZGc3M3BxVnE3MmJlTDV6RFYxRTdab0t2TXZMdFptRS1acDYtWTFGLXVSaFBNQXhYY3k3MlVFdTJtWHRYekhnejZHdUlPVTJz?oc=5",
-        "fecha": "2026-11-19"
-      }
-    ]
-  },
-  {
     "id": "dengue-cordoba-2026-s48",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -174,7 +145,7 @@
     "nivel": "alto",
     "casos": 2,
     "esperado": 129,
-    "resumen": "9 fuente(s) reportan dengue en Córdoba esta semana. Lo normal para esta semana son unos 129 casos (INS).",
+    "resumen": "10 fuente(s) reportan dengue en Córdoba esta semana. Lo normal para esta semana son unos 129 casos (INS).",
     "fecha_deteccion": "2026-11-24",
     "municipios": [],
     "fuentes": [
@@ -231,6 +202,41 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUZMOWFFUWpNQzB0aGhTWlVfWUk3dmZvbDVXRDlRSk1QOHNiTndheFpzcUhWU1NqVkhFTkFwbDNRRXBSNUdpLTJhTE80RnVVODc3VnhVaTNzbFpfVlZVRU9xRzBHMHZRN04wbEpDUTZwS2FRTHZkUXMwakM4UExFMUhMNA?oc=5",
         "fecha": "2026-11-26"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1B0NVFXaFdmOHNXT19CcHc1WHBtOUg0MWFHMFhkSWs3UHFLUUtJN0thSXBULXprXzJVV19GREljSlhmNzItUE15ajNHN0hkaHVMdDEtRjc3cGZwVGhoUk52czVPYXN0RnpGbE9UWW9wTUdMRDZHcEVUYk00c1llQWluZ082c09Fd011NHJVTnRnY04yb3BrdDI3VEo?oc=5",
+        "fecha": "2026-11-24"
+      }
+    ]
+  },
+  {
+    "id": "dengue-tolima-2026-s48",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "alto",
+    "casos": 3650,
+    "esperado": 254,
+    "resumen": "2 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 254 casos (INS).",
+    "fecha_deteccion": "2026-11-24",
+    "municipios": [
+      "El Espinal",
+      "Ibagué"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTc3VHZRNHRYYWM1R0JjZnNZdG9WcEdQNjNTWGpSUDF3QXpaWmRzZi1GMzNvWVNFR2V6ZUt2NUtlWHd1N0lmMW1oTXh1bU1wR2FySk9UbHFuWEphdTlHcjBYMXExTHZUVDlIUUNMdGJTaHM0X29UcmtvMU92MnpWRzdzNXBwakZBX2c5b1BseVExYXRRVHZDbWZXQ0tSZXlHSjdmNVh5OTgzekVoS3d1MnB3X3dva3NxRmd4UTlhdmZEMmZpWnA0NVlfZUY0U0NCSjZxNzdn?oc=5",
+        "fecha": "2026-11-17"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlgtSzdOWmtLVUJhTTZlclU0ZU5feGk3aVVhLXpyVHhtRmxoVlpnaDRsdzNvalhMV0g5SEZEcDRZTjBrVGdyTzF3UjFyd2NQSEhMRGNPNEJVZGRyNU5NM3RFckpoalczbmsxd3NZa2xiUjJOZGc3M3BxVnE3MmJlTDV6RFYxRTdab0t2TXZMdFptRS1acDYtWTFGLXVSaFBNQXhYY3k3MlVFdTJtWHRYekhnejZHdUlPVTJz?oc=5",
+        "fecha": "2026-11-19"
       }
     ]
   },
