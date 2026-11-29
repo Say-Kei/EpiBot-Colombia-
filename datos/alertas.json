@@ -138,6 +138,35 @@
     ]
   },
   {
+    "id": "dengue-tolima-2026-s48",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "alto",
+    "casos": 3650,
+    "esperado": 254,
+    "resumen": "2 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 254 casos (INS).",
+    "fecha_deteccion": "2026-11-24",
+    "municipios": [
+      "El Espinal",
+      "Ibagué"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTc3VHZRNHRYYWM1R0JjZnNZdG9WcEdQNjNTWGpSUDF3QXpaWmRzZi1GMzNvWVNFR2V6ZUt2NUtlWHd1N0lmMW1oTXh1bU1wR2FySk9UbHFuWEphdTlHcjBYMXExTHZUVDlIUUNMdGJTaHM0X29UcmtvMU92MnpWRzdzNXBwakZBX2c5b1BseVExYXRRVHZDbWZXQ0tSZXlHSjdmNVh5OTgzekVoS3d1MnB3X3dva3NxRmd4UTlhdmZEMmZpWnA0NVlfZUY0U0NCSjZxNzdn?oc=5",
+        "fecha": "2026-11-17"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlgtSzdOWmtLVUJhTTZlclU0ZU5feGk3aVVhLXpyVHhtRmxoVlpnaDRsdzNvalhMV0g5SEZEcDRZTjBrVGdyTzF3UjFyd2NQSEhMRGNPNEJVZGRyNU5NM3RFckpoalczbmsxd3NZa2xiUjJOZGc3M3BxVnE3MmJlTDV6RFYxRTdab0t2TXZMdFptRS1acDYtWTFGLXVSaFBNQXhYY3k3MlVFdTJtWHRYekhnejZHdUlPVTJz?oc=5",
+        "fecha": "2026-11-19"
+      }
+    ]
+  },
+  {
     "id": "dengue-cordoba-2026-s48",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -206,56 +235,6 @@
     ]
   },
   {
-    "id": "dengue-tolima-2026-s48",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Tolima",
-    "nivel": "alto",
-    "casos": 3650,
-    "esperado": 254,
-    "resumen": "1 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 254 casos (INS).",
-    "fecha_deteccion": "2026-11-24",
-    "municipios": [
-      "Ibagué"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTc3VHZRNHRYYWM1R0JjZnNZdG9WcEdQNjNTWGpSUDF3QXpaWmRzZi1GMzNvWVNFR2V6ZUt2NUtlWHd1N0lmMW1oTXh1bU1wR2FySk9UbHFuWEphdTlHcjBYMXExTHZUVDlIUUNMdGJTaHM0X29UcmtvMU92MnpWRzdzNXBwakZBX2c5b1BseVExYXRRVHZDbWZXQ0tSZXlHSjdmNVh5OTgzekVoS3d1MnB3X3dva3NxRmd4UTlhdmZEMmZpWnA0NVlfZUY0U0NCSjZxNzdn?oc=5",
-        "fecha": "2026-11-17"
-      }
-    ]
-  },
-  {
-    "id": "dengue-magdalena-2026-s48",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Magdalena",
-    "nivel": "alto",
-    "casos": 2161,
-    "esperado": 132,
-    "resumen": "2 fuente(s) reportan dengue en Magdalena esta semana. Lo normal para esta semana son unos 132 casos (INS).",
-    "fecha_deteccion": "2026-11-23",
-    "municipios": [
-      "Santa Marta"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkVNMlhtSHUwdUE2Nm5zdm5lSkgtckZkNFIzQmJnNFU1T2hEQTItQWJYMDJzTy1JdEQwZUk3dnJBTnZNekJNZk1VT1kwWHJPakV4RElNTUZHajVnQU1aWkZZRnd1Y012bjl1SDFGbEdPd0pQVnIzXzdOUlhOV0ZaT1JXNFpseG9iQ213RTNHWUpmVl9ZZ2NfU3RPbHFIeUQ2U0gycXV3cTlfNmNtc0hR0gGvAUFVX3lxTE9KRU0yWG1IdTB1QTY2bnN2bmVKSC1yRmQ0UjNCYmc0VTVPaERBMi1BYlgwMnNPLUl0RDBlSTd2ckFOdk16Qk1mTVVPWTBYck9qRXhESU1NRkdqNWdBTVpaRllGd3VjTXZuOXVIMUZsR093SlBWcjNfN05SWE5XRlpPUlc0Wmx4b2JDbXdFM0dZSmZWX1lnY19TdE9scUh5RDZTSDJxdXdxOV82Y21zSFE?oc=5",
-        "fecha": "2026-11-19"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUZiLUc4eVQ5WWtTd0UybVh5N1djdWhSMzNJWUR0dkFKcm45ZkI3MXFybTZCVUxVWUN4U0JBMEg4SnFYOHVleUpSclVHOE1FYm0za1pYY0NoVXlralJXeXVKN3dGSEozekFCZUdYdkdMTW1qcVN5WTZUbDE4cVp4bnVDSkg5eXVRRlhsYmZWMTJzbnFrY19sb2JwUFA?oc=5",
-        "fecha": "2026-11-19"
-      }
-    ]
-  },
-  {
     "id": "dengue-antioquia-2026-s48",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -263,7 +242,7 @@
     "nivel": "alto",
     "casos": 534,
     "esperado": 171,
-    "resumen": "9 fuente(s) reportan dengue en Antioquia esta semana. Lo normal para esta semana son unos 171 casos (INS).",
+    "resumen": "10 fuente(s) reportan dengue en Antioquia esta semana. Lo normal para esta semana son unos 171 casos (INS).",
     "fecha_deteccion": "2026-11-23",
     "municipios": [
       "Medellín"
@@ -322,6 +301,40 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVEZCTHpCNHhhN1A1Y3NuTXlBUG1uWlRUVTFMMEFWZXhXTUlVdFNaX3JjbndBTHA3MElvTE1MdWw0R05XYWIxT0dUWXlCSWVSdlh6OF9xaDU2dHd5WTBvQ3JfVVY2SmZqaGRMUzlqT0ZHS3JWY1dEMWg5TEMwdmJ1bjU1OEplZFhDaHZDVjd4dGlmQXlfeFFUbXBQY0N3WTdja1pCNTlMTFhnanR2YjJ2alRHN2U2ZDB1SzRNQ0s2SHFqX2V6VXZVMtIB1gFBVV95cUxQaHRTWjMtMlhYekpKaTJiTjhHQms4cE1aZUtMajRUUTJTWEc4R0NaVlRBbm1BTW5ZSGhlaEUyRjBDZEVaTlhlMUhGQmI2MnRCN1Z0b1RibnRfT2dSQkFWeklMVXVtUkZOZWF3Tk1HcXY5SFBQWWVyVUV2ZEtwMFBKTHNYX3BEakZPVWZ5VlBIYXFDdTVSbFZELVY1YW4yWURRdnpZRFQ2TmZTdV9UcWpvbHVNUWRMRUhVYklfemY1NkwzMkdTdWVDVW0wdE9KTFZJNkhCWC1R?oc=5",
         "fecha": "2026-11-24"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1KLVVKVlMyZUZrMTBJVjZhbFhERkF6R3g5V1YzREVXSDU4S1JIbmstd0tBOXBMVi12bUY3NkNpSEdMV2FLdWV1OG5wNGNiMlZsWWJYaW04d3BIWUlCYTRqUE92SmYyZk1J?oc=5",
+        "fecha": "2026-11-09"
+      }
+    ]
+  },
+  {
+    "id": "dengue-magdalena-2026-s48",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Magdalena",
+    "nivel": "alto",
+    "casos": 2161,
+    "esperado": 132,
+    "resumen": "2 fuente(s) reportan dengue en Magdalena esta semana. Lo normal para esta semana son unos 132 casos (INS).",
+    "fecha_deteccion": "2026-11-23",
+    "municipios": [
+      "Santa Marta"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSkVNMlhtSHUwdUE2Nm5zdm5lSkgtckZkNFIzQmJnNFU1T2hEQTItQWJYMDJzTy1JdEQwZUk3dnJBTnZNekJNZk1VT1kwWHJPakV4RElNTUZHajVnQU1aWkZZRnd1Y012bjl1SDFGbEdPd0pQVnIzXzdOUlhOV0ZaT1JXNFpseG9iQ213RTNHWUpmVl9ZZ2NfU3RPbHFIeUQ2U0gycXV3cTlfNmNtc0hR0gGvAUFVX3lxTE9KRU0yWG1IdTB1QTY2bnN2bmVKSC1yRmQ0UjNCYmc0VTVPaERBMi1BYlgwMnNPLUl0RDBlSTd2ckFOdk16Qk1mTVVPWTBYck9qRXhESU1NRkdqNWdBTVpaRllGd3VjTXZuOXVIMUZsR093SlBWcjNfN05SWE5XRlpPUlc0Wmx4b2JDbXdFM0dZSmZWX1lnY19TdE9scUh5RDZTSDJxdXdxOV82Y21zSFE?oc=5",
+        "fecha": "2026-11-19"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOUZiLUc4eVQ5WWtTd0UybVh5N1djdWhSMzNJWUR0dkFKcm45ZkI3MXFybTZCVUxVWUN4U0JBMEg4SnFYOHVleUpSclVHOE1FYm0za1pYY0NoVXlralJXeXVKN3dGSEozekFCZUdYdkdMTW1qcVN5WTZUbDE4cVp4bnVDSkg5eXVRRlhsYmZWMTJzbnFrY19sb2JwUFA?oc=5",
+        "fecha": "2026-11-19"
       }
     ]
   },
@@ -3942,66 +3955,6 @@
     "fecha_deteccion": "2026-10-30",
     "municipios": [],
     "fuentes": [
-      {
-        "nombre": "INS · BES semana 42",
-        "tipo": "oficial",
-        "url": "https://www.ins.gov.co/BibliotecaDigital/2026-boletin-epidemiologico-semana-42.pdf",
-        "fecha": "2026-10-24"
-      }
-    ]
-  },
-  {
-    "id": "dengue-norte-de-santander-2026-s44",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Norte de Santander",
-    "nivel": "critico",
-    "casos": 709,
-    "esperado": 324,
-    "resumen": "Confirmado por fuente oficial (INS · BES semana 42). 709 casos en las últimas 4 semanas frente a 324 esperados; 5906 en lo que va del año.",
-    "fecha_deteccion": "2026-10-29",
-    "municipios": [
-      "Cúcuta"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0JjelJkT0lYRG9IZmVUNGJvaV90ei1SU2ZncDJ0UkF4NGREMTBDMW1jWlk2VW5WOWJTMzhIQXU5ekNmQml1ZHhrOTQ3Wk5tMDRCb1VHSHpuSG5fRjVpd3ViTkx5c0poN3Y4NjdKZDJnVFIwMVltZl9vWWJCRE5rd2xWZ2ZPZ2k1bWU0eHU5Y2FDREIxS0pyYWpPMEFBZE42ZzVFY2hUcUN6SEJrU3FJU1RxZGk3QQ?oc=5",
-        "fecha": "2026-10-29"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQU9XNVVMa083eFZKY3VpUmdGUzZnS19iWTZTVHlOaTdBMFpJQkxYaW0tb2xMUnVhOFdoMnZLaFFIalVyR1Q1dEZjSkZOd2JFbGhGcGhnSEVWY2FCX3JmUFZGMnpBbjFrVTNDVXE4V3V3SmVUQXVLaGtHMWJsUmYwN1lTSGRocWdpUjVoVjVadHJYdzhOdW1LajFvNGFlMkh6Nm15S1JOMnowMnc?oc=5",
-        "fecha": "2026-10-29"
-      },
-      {
-        "nombre": "INS · BES semana 42",
-        "tipo": "oficial",
-        "url": "https://www.ins.gov.co/BibliotecaDigital/2026-boletin-epidemiologico-semana-42.pdf",
-        "fecha": "2026-10-24"
-      }
-    ]
-  },
-  {
-    "id": "dengue-cundinamarca-2026-s44",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Cundinamarca",
-    "nivel": "critico",
-    "casos": 480,
-    "esperado": 154,
-    "resumen": "Confirmado por fuente oficial (INS · BES semana 42). 480 casos en las últimas 4 semanas frente a 154 esperados; 1949 en lo que va del año.",
-    "fecha_deteccion": "2026-10-29",
-    "municipios": [],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYmVoZGI3cTgyUnZpNGx0b1ZtYWk2WmEyRXhvYy02Qi1TcmxHQ0NrOUlkb3JpS3ZoUVNDTlU0bFlIRHRNVWFmQVkzZ1ZCc2VPOHA0M2c5TXFNZ1pyaWF5VjdwMEtuX3dpUkVCbXdubHFLb3ZmWmJCejc0UXB3R3lIWi05WUxLSTY4MVIwQjhJWklRV1RNakJ1SDdqMDNtRFRNendCNFQzb1VrdGd5MnRydkdFSjZZX2prNkJ0VTl0c1A4aVQyLTBBeGZLSzlmcVNy?oc=5",
-        "fecha": "2026-10-01"
-      },
       {
         "nombre": "INS · BES semana 42",
         "tipo": "oficial",
