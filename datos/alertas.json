@@ -1,5 +1,53 @@
 [
   {
+    "id": "dengue-caldas-2026-s49",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Caldas",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 8,
+    "resumen": "1 fuente(s) reportan dengue en Caldas esta semana. Lo normal para esta semana son unos 8 casos (INS).",
+    "fecha_deteccion": "2026-12-01",
+    "municipios": [
+      "Supía"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWRiVlVjS3RCSXluM2lfeGhXYzdDNnRWMW03UWVnSHhsc2pvTm1PUi10U3VsMEhDYjFYdFhhMTNSVEZfMlBSckJRbURlWVk2WHNSQWl4dUFXbjlLQ2U4bV84TUtXUE9kd3hqb3JIQndtdlRpOFo2N0FQbXdPbkc4MlF0ZlladnFCcksxVEtac0pWYTJOY09GOTZEMjJuOFU1QnJYNG1idkxSWEtJU2duX05VNmRXeS1MVk9PdzZnRWdZSUdFYUV3ZEYxNHNocjh0UmFicHAwSjZMOWszMl9vcG1nbUpDc0JxZU5NRjJhVlU?oc=5",
+        "fecha": "2026-11-30"
+      }
+    ]
+  },
+  {
+    "id": "dengue-atlantico-2026-s49",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Atlántico",
+    "nivel": "alto",
+    "casos": 3845,
+    "esperado": 256,
+    "resumen": "2 fuente(s) reportan dengue en Atlántico esta semana. Lo normal para esta semana son unos 256 casos (INS).",
+    "fecha_deteccion": "2026-12-01",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ21pbWpsaTA1N0l0WkdUUm00MTlCX3dLUFQ2dXJwV2wwbTFLU1M2d2FjQXRNVUZzUWV4ZzRBZHJibTFRcEN2MEs2Rk5uZWtSMXBkUnU3YjR3SXJsc3NnQ3NyWUZqZWJneVlpbDk4Y0ZrdmFzZ0dseXVHaUd4cDN4UElaaHYwQ1R2TWY0WDJPTzF4QWdNbFBUU0NSSi3SAZwBQVVfeXFMUDdEek85U3ZxMWRwcEcwM2pndFRpZmVwT3RXNXphdThFSTVTbUhPRkRpQzBzU2xkb2Q3bHpYd0M1YjN4YzZXeklRT2ZyX3dLZFowM041SjMtTjdrX1RiM3BaUzNocEY5ZzVtLWZZVWxyYjhNUmpad183THpYRUtpXzFlNmd2S0tpUUUwZmVaejV6YzZ6bE55VmdZWGVx?oc=5",
+        "fecha": "2026-12-01"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWHBXdU91Z0Q0MG84REZuX3RwQlFDcUJxQzlYdUwzVGpEcUdya0s3ZFNRRTdHSVNIeHo0VmNMdzU5N3ZkVDNtNVRsZTZSQXhRMjAxVGx6dkJwVl81Rm5TX01CalhnZ0M3aWtCYUxZMFZmMi1rcGxNSTlWdXRsSlQtM3ZRd19TNVBYbUhlUHIwY3V3MTlGUldja3A4eGZhdHI2UTJEeUg1V3JiX2RBYVRTOTlB0gG6AUFVX3lxTE9zeUdhV2JPYUI3eE9pUl9pWVZWRVpQNTFnRXZFNlNIVXdKQWhyYUI4N2VucUxlRTNwVHNHLVljVTBBdFhhcjZKajVMTGRIRGI2a0k2S1NmVUJFSU5yYjVjTWdITHQ4Mm9vekpnVEVQdzJmREo5WmREUm0wT0I1aHpBdkJPWkFHUnZLRGF5OUFsZElsRGZFVDFoMnd2ODVKVEhIQlJHUjVrQU9FWGwtWWt0T1hxNXJnT2psQQ?oc=5",
+        "fecha": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "dengue-magdalena-2026-s49",
     "patogeno": "Dengue",
     "tipo": "virus",
