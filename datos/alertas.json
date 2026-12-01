@@ -1,5 +1,27 @@
 [
   {
+    "id": "dengue-valle-del-cauca-2026-s49",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Valle del Cauca",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 617,
+    "resumen": "1 fuente(s) reportan dengue en Valle del Cauca esta semana. Lo normal para esta semana son unos 617 casos (INS).",
+    "fecha_deteccion": "2026-12-01",
+    "municipios": [
+      "Cali"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuY3VqWlk1X0lTOEdPMVVjeFpjZzhna1FrcEc4MHktazdHb3VFTEZGdjZkZURPNVRQb254Z0VqNV8xa0EyMlZsckluRmVDaWpGemllUW9USjhvWlow?oc=5",
+        "fecha": "2026-11-12"
+      }
+    ]
+  },
+  {
     "id": "dengue-caldas-2026-s49",
     "patogeno": "Dengue",
     "tipo": "virus",
