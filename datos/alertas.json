@@ -1,5 +1,27 @@
 [
   {
+    "id": "dengue-huila-2026-s49",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Huila",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 120,
+    "resumen": "1 fuente(s) reportan dengue en Huila esta semana. Lo normal para esta semana son unos 120 casos (INS).",
+    "fecha_deteccion": "2026-12-04",
+    "municipios": [
+      "Timaná"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHNYUEhTMHZsbk12a1RJUTFfY2RENDdLekktWWk2YzRzZ3NwNDNBak1DbDFWTG9XMmxwTk9PeV80Vk91eFMtZWoxNDhpbmNlTVJESDJfc3NuQVV1ZzVBSTJaSWNpeGhfamhfc3RhU3dnNThEcEFtQ3JtVF9ZbWRFeXdTTjlZbUxnYVN2VVBfYjhzOU03dl9vMnlGSV9SZ05aSlM4cHA1Nkd1dw?oc=5",
+        "fecha": "2026-12-03"
+      }
+    ]
+  },
+  {
     "id": "malaria-cauca-2026-s49",
     "patogeno": "Malaria",
     "tipo": "parasito",
@@ -2398,129 +2420,6 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbVdKdEF0UXJUNnB2eTJXcHBXZWZxanBGWUFoVUIxRmpUdW44dnluM1F6bDR3MC14ZnI1Q0t5eElpUHI0djJLV2JCYmk2UE43SWdUb1dRNUpvRkxUdWJobmZxZUptSVQ0X2Q2WlN0VkdDWk9IOWlIZ1dXMVBCSTJzMGxUc2I4LUZTbzRsctIBjAFBVV95cUxQdW9feEtHY3ZJRXFyV0x1aDl6RVBjZlIyQmgwM1llLUhiVzBpOElxYUs5c2FCUDR3UjBkVW9VMHdXQ3hCZlRKVGFnVG15Z05Uc1JZZjY4VEFuMEJoR0g4enlPWmlNeFViWm1uRUowdHpiMEhaWlV6Q21CM2hyMVVJb0NnOF95UG83MEV6cQ?oc=5",
         "fecha": "2026-11-05"
-      }
-    ]
-  },
-  {
-    "id": "dengue-magdalena-2026-s45",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Magdalena",
-    "nivel": "critico",
-    "casos": 841,
-    "esperado": 197,
-    "resumen": "Confirmado por fuente oficial (INS · BES semana 43). 841 casos en las últimas 4 semanas frente a 197 esperados; 8010 en lo que va del año.",
-    "fecha_deteccion": "2026-11-03",
-    "municipios": [
-      "Guamal",
-      "Santa Marta"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTEI0dzZOYjZnNnRxMmRqaDBIcnROTVhiZlhpcWdwdUNnSVBLWlA2dDgwV3c1d0MzY203LVNGLXhvQjlrTW9FMkF0X0FQa3NsUEdNWmpiT0VJUGlKRUI4bnpjU0RFZnZseUE2NFZMRUZ4ZTJFZ19oMFJaVGpjSmlTTkFxVjRDR0NBYVY2VUxnRThzbW03dHBEcDJpZEhlSWZHTWpzbHlCZDN4QjFUSHA4OHpxaTJ1bEQtTWtRN2dwZS1NQVdYQ0VVM09RWk45V2M?oc=5",
-        "fecha": "2026-11-02"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRGNBR3FEV1FialAtVzY3SHJmbWY0OUFSTlFjS1VGeTVvdXZkWGhMMFpyYWJnenR5Y2NUbllPbG1YR3FJT0c2ay1heUZacDkwM2cteFo3YnpHeDZnSEJTdGFBenNOTlZGY1dwSTVJaEZIclVWcHNaTGhBcERLNmpMSXN4czdadjU5UXdxTEZubEZuZXl5V2VfN0FieGZwTFhiZW5fQXBnamc1a1o2MUZILdIBxAFBVV95cUxPMFpZOTRIcEpRV0ZXd1dnRUp2U2NCLUhMbVhkLUxIVmkzd21oekFPT1lMLVBQQVhSblJTZi0tbnFadE9GU0R0SFlweFZwYXJQazF5WW1SOXQzbnZxc3gyUEtXZHFPVC1hNGIzRDBEYkl2OHNzRW9HbVQ1VHJMLWhLRGpMOUNZVG1FdUVQSy04YWJvTXdGZ3FsY29CYXVLTUVZUzZjOGdqZ3VrVDIzU2dTT3ZfZmoyVGxMSklodFotam5ocVVZ?oc=5",
-        "fecha": "2026-11-05"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU1lOV29NdmpoaC1icHIyV2JDU3lYdW9MU0lCUUxxRFhNUTdPRmRrUEp1RHlJVVUxMmRZY2lrdmtiajJRZENDZ0g0X1p5YnJmUHhZSTdoSWRaaVcyaDZhZm5EYlJacEtjNFhLQmpvWVVvd1VGblhmUXAtSHgyOVRoZHBDNXpJRS1WNXVQc1FQeGo5eVFUaDgzek1mbExiR0stY281ZG4zNVBkUEZHZ2pUdFpTSDJRM04yTjdNOGxwUTNlSEYzMnNIcUVsUWgyZkNtd1E?oc=5",
-        "fecha": "2026-11-05"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQR1VSMmNYSndWX3lSZHdwcEE2YXRwcFVNWm9fUzBqSUNYMnZMUWlFaE01cTZEWHdlT2JReGVGNV9kNjRDYy1OcElCRnhzMFNUdWdFVi1kZS1BSm9iX1BNeWlHa0tVMmlkeFBna256ZGk1aUxFMEJrdF9rUGlhZS1OOHdFb0toeDR1aDNnVnFDTEFIT25DUzFtRTU1QnNMblNSbkFnUEJjNjVaYUFlSC1GVzEyNjlUWFlSUzlN?oc=5",
-        "fecha": "2026-11-05"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNejJSbGZlcVlzTkhGTzdXalF1SEYyR19tZzh1MUUyYzBWQWU3SENMUXhqMnNGNC1LSU5PY0h0bXEwTkZjSE9NR0dnQXVweWYtZkw3akJKc1NrclU5amcwejFMMzlwdUxSNzJ5d3VWQTBKakN3LURQNks0enhoZDhaQVEwOWVUVU40TkUxbzBFYTdoN3RKelowZUZ1MDRZTzJ6LWxHRmJSeFJFclZVT3gzODBnY2JSeEHSAcsBQVVfeXFMUHJEOUhyRk9RYk1KaGFtV2xmNTM5QlhpWE0yRFJTLWNTN0kycWFlT2pCZzFNMWRyZ09wa09ZR0N4RDk4SGtFQk5xTGRKTzl5Tmk1dkFnclFjdDVzRm5TaGhHTzdpWk1ZNmhpUmtfRW9mbm1MU21ET3FXai1LTUV1eUprQkhHaGV2ZlUyRXFnWWJUSFI3b3RGS0hHWlZwa3lMdEc1YnYwRGhhaDFEMDZkUmpTdFdzZnBsUnlHRXVySlVaTzBiNnBEQjZLeFE?oc=5",
-        "fecha": "2026-11-05"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQjFmMU0zMS1zWWxZbG5LQXhUSmM3YVljaFVZNTFhelZPaUxVX2NYNTZFV0dFQ3ZRVWp5SW5ZeEJpVzhqUVVwWl9TR2NkQ0ZwU2xQYW1CVkpLUXBvZno2RTk3TjduU2RyaDZXMkRmRWV0b09hZFhtRDdZU0xCUk5sTnlNb0k5QWtIcXF0R0NJSDFpQk1WZWFSZGllbnpBS2pONHIxS0hfRmszZnAzTDU3VVBEQkNIdUxZYUE?oc=5",
-        "fecha": "2026-11-05"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeE9lckxkRnU3R3NERlVTUzl4SFI5aXBidDdzN3luWTVHdm1lb0JCV1FwbkRST2NHX1NpRktWV3FpNzd1Rzl4Q2loakxKaW9wUncxc0xBbjdVbVhrcHlYWEx0OE9NeE00NlFOdksyR3RRS2puOG96OEpGTG8zMU5VMFZKeTFLSWZrdnBJSGoybGFGWmJBeDl3NmdZRQ?oc=5",
-        "fecha": "2026-11-06"
-      },
-      {
-        "nombre": "INS · BES semana 43",
-        "tipo": "oficial",
-        "url": "https://www.ins.gov.co/BibliotecaDigital/2026-boletin-epidemiologico-semana-43.pdf",
-        "fecha": "2026-10-31"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRVBmSkVMT3VsSzRZY2NlbFFxZzQyeE43QVBfa3ViNU5hYVhqT0ZfdjVTeTVJTnNyb21BV2otWHItYjRjQ2dtTjBqVDB1U0V1UGxSbmN6OFFpMEJ5d2k3eUlxT2VkdVhuSUJITXE1b1NHaGR2ME5ZZnBxd3l0c2xZaUVaZWdaS3UteUY0amZ4WmxEWW8yR08zMGNFbFVjNFlJZDc0cENFZmJPeXNoYVlUQnJoZ19Wd0drSVVrUTg5bzRDWmF0WDlzbjVJenhSX0k?oc=5",
-        "fecha": "2026-11-07"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPR0JDRDgyS3NkSERIaTdPZTJGd05Bd2VyTTdGcHplc1BSN3dZNS1Ba1d6V01HdTd4VjZuZmNzaUZrTmFPbnVOME45eG1VUzV1eC1KdFFfd3RGQXhiUzhkRWE0R3pIek85dGtqR3htVUZxZTc3Y2JUNmNPRUFkZ01IdmZIZWQxS2M4aHJxamVsQk42b0xzRG0yamIzQ3JhYXY5SURqWmVR0gGmAUFVX3lxTE9HQkNEODJLc2RIREhpN09lMkZ3TkF3ZXJNN0ZwemVzUFI3d1k1LUFrV3pXTUd1N3hWNm5mY3NpRmtOYU9udU4wTjl4bVVTNXV4LUp0UV93dEZBeGJTOGRFYTRHekh6Tzl0a2pHeG1VRnFlNzdjYlQ2Y09FQWRnTUh2ZkhlZDFLYzhocnFqZWxCTjZvTHNEbTJqYjNDcmFhdjlJRGpaZVE?oc=5",
-        "fecha": "2026-11-07"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmdYUGJqb1Y3LW5yYkRZM19yMVhaZ0dPTEx4REp6MXRKUjVnREhQM2pqMDdnUG9oSXpXX2liM0ktWGszYjZqU2JWaWFRdHdnLVAyeDN2NExYQV9PMHd1TzlRXzJoRlBhMkk3N19DdVo5cWlEczFOVDNPNmo2WGU2bzFUbmp4OElZRlUyVF9GUEc2M1g0SzZuZDJtVm1FVnM5Q1HSAaIBQVVfeXFMTVJnWFBiam9WNy1ucmJEWTNfcjFYWmdHT0xMeERKejF0SlI1Z0RIUDNqajA3Z1BvaEl6V19pYjNJLVhrM2I2alNiVmlhUXR3Zy1QMngzdjRMWEFfTzB3dU85UV8yaEZQYTJJNzdfQ3VaOXFpRHMxTlQzTzZqNlhlNm8xVG5qeDhJWUZVMlRfRlBHNjNYNEs2bmQybVZtRVZzOUNR?oc=5",
-        "fecha": "2026-11-07"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYU05UlVlNEJxSXY0cFQ4NVQ2ajRVNGotblJBNndtSkY0Y1dUSHJHYTJiRk5BN1F5UXZkbl9Zelg5N0ZDc1VBQ3k3TjJNOWxVZkotT0tmeF94Y0JnS1VwLWU4Sjc5UmxCOFpZTXVjMzNqcGViaW1BS1l5RDhQdkR2WTFseEhKZ0tYTWVUZjdxZzAyYnZUV0lFZ3RZS0k3d1ktN1Z1VFdmLWh3aUszMWhwUHRTNElPeGtIZGpBU0g4TXFrZw?oc=5",
-        "fecha": "2026-11-06"
-      }
-    ]
-  },
-  {
-    "id": "dengue-cesar-2026-s45",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Cesar",
-    "nivel": "alto",
-    "casos": 475,
-    "esperado": 258,
-    "resumen": "Confirmado por fuente oficial (INS · BES semana 43). 475 casos en las últimas 4 semanas frente a 258 esperados; 6745 en lo que va del año.",
-    "fecha_deteccion": "2026-11-03",
-    "municipios": [
-      "Valledupar"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQW5IWkFVTW4yYzZUa3VCVENWRTJ6dWVpaGxsTVhRaXFaQTFVUHktRkRjdW9RazVkTHFhN2Q0c05KaWNaa2VBZ0pxNVY4My1IbnBEdC1xMEtTYXpKSG5WZk01ZFFVQWFieHJ4U09zNlFHbkFJSE5vUkRwNUdBX3BZV0NFVVZMWVZlcGFqeUd6dUtoZjRMR0p4V3kzQUIwZHlndE1KeGM2Q3ozblR4MDd2c1NNbVBoQ1RmSXhZ?oc=5",
-        "fecha": "2026-11-03"
-      },
-      {
-        "nombre": "INS · BES semana 43",
-        "tipo": "oficial",
-        "url": "https://www.ins.gov.co/BibliotecaDigital/2026-boletin-epidemiologico-semana-43.pdf",
-        "fecha": "2026-10-31"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUDFCQThadXN6TTRzTjgtaWpPb08xUnBzT1RrSlIyeDJDdlRFRlJKeW1QbnE2U3lJdXhYbFFmZGxIaFV1aURTTk9HSG9vZmRWYlhyaWVpdm0yRlRWVjNYMnhPb2Nma2M5WVpJTzFfNUJnN0tubDRwcGJNOVE4THpVdURYRkpVS3JiQ2w4Z3Jlczgtd1BV?oc=5",
-        "fecha": "2026-11-06"
       }
     ]
   }
