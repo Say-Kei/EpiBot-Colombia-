@@ -1,5 +1,25 @@
 [
   {
+    "id": "dengue-tolima-2026-s49",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 264,
+    "resumen": "1 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 264 casos (INS).",
+    "fecha_deteccion": "2026-12-06",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNX0RDQVF0bkNvQTh5NE4ybmZIQTdQNkJMcGMxc0VsNDJrUEY2NzdmV3owWm1ncUREMjBCWFJMV05jREhzTWd6d09jN0NuVXl4U0c5NWM3Zjc0Q2VQYU40QnlZY1laZ0JrbEpJMTRYSHRMMlZQcERIckRUZEpqZy1DVURTWnppU0hHS2ExeUY4QWc0ejdXTmE00gGXAUFVX3lxTE5paFY4RnFqS3JfSy1ZdEtvSVVpSDBiWjNqLTQ1c1BlV09FNlFZZE5UcTgtZ0xwLVFua09SbFdmZ3p1RGpFTDNOZXNoNE1EdXUtcGVzNHJoa05XV1BlVTRCc0ZvX0lNWllYcUNXWG1BUFdKcVRGUWhYM19kc1VUYndHY1NEakxwRVFTRDhzRVRrbjFrMFZoMkk?oc=5",
+        "fecha": "2026-12-03"
+      }
+    ]
+  },
+  {
     "id": "dengue-huila-2026-s49",
     "patogeno": "Dengue",
     "tipo": "virus",
