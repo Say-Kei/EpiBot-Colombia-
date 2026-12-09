@@ -1,5 +1,71 @@
 [
   {
+    "id": "dengue-tolima-2026-s50",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "alto",
+    "casos": 1900,
+    "esperado": 270,
+    "resumen": "1 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 270 casos (INS).",
+    "fecha_deteccion": "2026-12-09",
+    "municipios": [
+      "Ibagué"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmJqTGJQczBmY3d1MG9rQWNlOWlpZ1lyUWc5eHVUWS0zRXA5QjIyaHlfb0RyQ2pvY2FoVTQ0cm5La3ZlemJyT2ZieHMycFNTbk5kZWlTd04yN04tNm1BX2Y1Y25MNTNHTW9GcHdGRFZQZjVlbGJ0NHFjV2Q0MERURE1uN3FDNDU2cUg2SVJfMlU0QQ?oc=5",
+        "fecha": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "dengue-risaralda-2026-s50",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Risaralda",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 45,
+    "resumen": "1 fuente(s) reportan dengue en Risaralda esta semana. Lo normal para esta semana son unos 45 casos (INS).",
+    "fecha_deteccion": "2026-12-09",
+    "municipios": [
+      "Pereira"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qM19pMTRhQXNBNHZrUERMWEZtdEU1anY0NFZhRXhMcGpyQ3F0bDFNV0wyNEY5cThpa2xTSGtUVkI4Y3llT3VLQ293V1BHdm16b2NVa0tzQ3lSaGNYWVpWVDNsal9qYlg0OFJsbzNfTW1KdHFWb3V2emdlZURZTW8?oc=5",
+        "fecha": "2026-12-09"
+      }
+    ]
+  },
+  {
+    "id": "dengue-norte-de-santander-2026-s50",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Norte de Santander",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 154,
+    "resumen": "1 fuente(s) reportan dengue en Norte de Santander esta semana. Lo normal para esta semana son unos 154 casos (INS).",
+    "fecha_deteccion": "2026-12-09",
+    "municipios": [
+      "Ocaña"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLTVnVlJleEo2MktqZFRjMlgyMmMyN0tKRkttNmwyekxfSHBqcnMwSGZMZjJvVmw1WjN5WXBQOVhfQUVTbVg5akgxTTVzeEJmWUFXTmh0ZjNBTVBWcEM2bG1MMU5mdU9HS1BoUk82UjJsWEVKdDlLMmpIVXpTSmZ2QzNoRHBTRkIxT1pId05icngtMFM1LW91aGFB?oc=5",
+        "fecha": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "dengue-antioquia-2026-s50",
     "patogeno": "Dengue",
     "tipo": "virus",
