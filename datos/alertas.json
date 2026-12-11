@@ -1,5 +1,25 @@
 [
   {
+    "id": "malaria-cauca-2026-s50",
+    "patogeno": "Malaria",
+    "tipo": "parasito",
+    "departamento": "Cauca",
+    "nivel": "bajo",
+    "casos": 2,
+    "esperado": 37,
+    "resumen": "1 fuente(s) reportan malaria en Cauca esta semana. Lo normal para esta semana son unos 37 casos (INS).",
+    "fecha_deteccion": "2026-12-11",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2pPa1VzdUxXT1ZQazJFS3ozTDk0WWpSWHp6S2tkb0JIUnFCcm5KQ1VOVkRhU21qc0EtVzdsSXpjSjQ3YmV5a3RqQlZEQlFmbWZiT1c2SlhlZXQ1N3dUWDZzNmQ4ZndvTFRwZmxjVmpncnZTLUpjUnptSWdnVGZMVzRXQzZEQ2owd1NGMDRHRGdOWDlkbEpjUUEzYXd0N2ljT0FEY196TUNxWXE1OEk2NWNNRQ?oc=5",
+        "fecha": "2026-11-28"
+      }
+    ]
+  },
+  {
     "id": "malaria-bolivar-2026-s50",
     "patogeno": "Malaria",
     "tipo": "parasito",
