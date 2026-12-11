@@ -22,6 +22,34 @@
     ]
   },
   {
+    "id": "dengue-tolima-2026-s50",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "alto",
+    "casos": 2000,
+    "esperado": 270,
+    "resumen": "2 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 270 casos (INS).",
+    "fecha_deteccion": "2026-12-09",
+    "municipios": [
+      "Ibagué"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmJqTGJQczBmY3d1MG9rQWNlOWlpZ1lyUWc5eHVUWS0zRXA5QjIyaHlfb0RyQ2pvY2FoVTQ0cm5La3ZlemJyT2ZieHMycFNTbk5kZWlTd04yN04tNm1BX2Y1Y25MNTNHTW9GcHdGRFZQZjVlbGJ0NHFjV2Q0MERURE1uN3FDNDU2cUg2SVJfMlU0QQ?oc=5",
+        "fecha": "2026-12-09"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNHRBVlB0OExfUWc2N1cwQl9HRUhteHpyeXdSSmV5VHJPeEZqZTdGRjRkcUM0Nl9zcHlHeTNsYm5sMFp2b2FEMUpIc21WbnUtWVhQQlFadHJlWHJfRHFQa040OHlNemRDRkNZUXptWG1uT0JTX1g5QTVwdE53cy1tUjY1RzJvOVhTazZFVEI2V2xVRHpoZzB2MXprVDhJR3VfcTdfZnVlOURKWEdEN2hFUWpYNGM?oc=5",
+        "fecha": "2026-12-10"
+      }
+    ]
+  },
+  {
     "id": "dengue-risaralda-2026-s50",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -45,28 +73,6 @@
         "nombre": "Prensa",
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQXzZ1QlBjOGNwME5qNXBEdTlFOExBcTMtdERlcmFUU3ZOUzc0clVEeFlGVkRWeWdBZEpSVzZUQ2dUOEVTS0gwRUxZZnZnU2FodVFRWU1JTF9yMllyT3U4T1FlcS1oYVJaRkZWVnlXZ3BJaHF4aXE5R2xKMGV2ZzZ1SnR4dkVjc0RNcUNmVDdObUNBaVp0MEUyaDJHR3NVOXFQdHJLOExrbkYxSm1scGlB?oc=5",
-        "fecha": "2026-12-09"
-      }
-    ]
-  },
-  {
-    "id": "dengue-tolima-2026-s50",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Tolima",
-    "nivel": "alto",
-    "casos": 1900,
-    "esperado": 270,
-    "resumen": "1 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 270 casos (INS).",
-    "fecha_deteccion": "2026-12-09",
-    "municipios": [
-      "Ibagué"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRmJqTGJQczBmY3d1MG9rQWNlOWlpZ1lyUWc5eHVUWS0zRXA5QjIyaHlfb0RyQ2pvY2FoVTQ0cm5La3ZlemJyT2ZieHMycFNTbk5kZWlTd04yN04tNm1BX2Y1Y25MNTNHTW9GcHdGRFZQZjVlbGJ0NHFjV2Q0MERURE1uN3FDNDU2cUg2SVJfMlU0QQ?oc=5",
         "fecha": "2026-12-09"
       }
     ]
