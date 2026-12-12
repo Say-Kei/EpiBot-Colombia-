@@ -1,5 +1,25 @@
 [
   {
+    "id": "malaria-norte-de-santander-2026-s50",
+    "patogeno": "Malaria",
+    "tipo": "parasito",
+    "departamento": "Norte de Santander",
+    "nivel": "bajo",
+    "casos": 1106,
+    "esperado": 33,
+    "resumen": "1 fuente(s) reportan malaria en Norte de Santander esta semana. Lo normal para esta semana son unos 33 casos (INS).",
+    "fecha_deteccion": "2026-12-12",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdmlmN1dkTTlXbllTZWI5YzZtNEc4eEdSQ0ZmUGJURHFKcUk2Ujh0QzRzQnFDTDM0MmVEQjN0NUJZemdScGxjTG5rR0l1V25zV3ZzTUVuVVVrTkFiajE3Q24wVjkzX3hhenlDanJSRlBGaUhDZEFfekY4S0U1Z0ZVOVdSemZRLVBWT083Y21HbjJua1A2VGRjM05aZTBYaWx6SmY0Nm1nXzJqM241emw1eW82RXBud2c?oc=5",
+        "fecha": "2026-12-12"
+      }
+    ]
+  },
+  {
     "id": "malaria-cauca-2026-s50",
     "patogeno": "Malaria",
     "tipo": "parasito",
