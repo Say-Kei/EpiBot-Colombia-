@@ -1088,27 +1088,5 @@
         "fecha": "2026-11-06"
       }
     ]
-  },
-  {
-    "id": "dengue-norte-de-santander-2026-s46",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Norte de Santander",
-    "nivel": "bajo",
-    "casos": null,
-    "esperado": 131,
-    "resumen": "1 fuente(s) reportan dengue en Norte de Santander esta semana. Lo normal para esta semana son unos 131 casos (INS).",
-    "fecha_deteccion": "2026-11-13",
-    "municipios": [
-      "Cúcuta"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSWRBZlRqTC1mWnlzQmhaZjA0YlJFamhzSlp2eVZkWHZHWjJpR25kSmpHVENVVll2bkd1Z0NVTUd3TmZFa0VMRXhseXlVcjZScUJvdWt5YUJTeEFCbno3YmU2X3dib1F1TWZpQm1nY2o2cEd4WktUekdPbEUwR25vVUR0cXFaclpMVVNPd2xaN0JnbFJ2amNvSXI5UkFCRVlYNnJZcDFKOW5jdkZFMlNUX3MyM3p2cTh1N3k5SQ?oc=5",
-        "fecha": "2026-11-13"
-      }
-    ]
   }
 ]
