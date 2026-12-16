@@ -1062,25 +1062,5 @@
         "fecha": "2026-11-02"
       }
     ]
-  },
-  {
-    "id": "malaria-cauca-2026-s46",
-    "patogeno": "Malaria",
-    "tipo": "parasito",
-    "departamento": "Cauca",
-    "nivel": "bajo",
-    "casos": 2,
-    "esperado": 44,
-    "resumen": "1 fuente(s) reportan malaria en Cauca esta semana. Lo normal para esta semana son unos 44 casos (INS).",
-    "fecha_deteccion": "2026-11-15",
-    "municipios": [],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm1fcnNobHJhY1IzaUl6Skt1eHVFQ3A2UFFjVElpdGdndVJxMDVDcmVYLS1mU0h0ODhHNUFYNVFRM1E1NFRBRjVZTUdrNThCbDI0blhNN0NjWmJJRkFmblBQU0pXMTRiWFEwUkVkc1paYXJOUGRyc0doVEpCUFhmQjBIcktnLXowTjdfdjMxUXpidWotUVMtSmstV2J6ejdERm04?oc=5",
-        "fecha": "2026-11-03"
-      }
-    ]
   }
 ]
