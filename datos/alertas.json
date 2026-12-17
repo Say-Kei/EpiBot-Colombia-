@@ -1,5 +1,27 @@
 [
   {
+    "id": "dengue-tolima-2026-s51",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "bajo",
+    "casos": 2000000,
+    "esperado": 249,
+    "resumen": "1 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 249 casos (INS).",
+    "fecha_deteccion": "2026-12-17",
+    "municipios": [
+      "Ibagué"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2RUaVQ4b0x5aldJNndkTEVabUpqeXY3SFZLellfN056TGEzamQ1WE9DNlhHZUE2SUdPNHR0MkYwa3FXN2RJYXk2c3ZUQkc3WFJaLTN0SWxmaGs1M29hZW42RnZnS2I4R1hmVm9PYzZURk8wck1VeHFCWGQtamZUcVVUbTNYYkFzLWhObDdoN0lZLTFtQlg5OHlUTm5kbVpVZzBDN1QxUkQ1eVF2Zk96ck9sV0s?oc=5",
+        "fecha": "2026-12-17"
+      }
+    ]
+  },
+  {
     "id": "dengue-sucre-2026-s51",
     "patogeno": "Dengue",
     "tipo": "virus",
