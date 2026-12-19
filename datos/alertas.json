@@ -1,5 +1,31 @@
 [
   {
+    "id": "dengue-sucre-2026-s51",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Sucre",
+    "nivel": "alto",
+    "casos": null,
+    "esperado": 78,
+    "resumen": "2 fuente(s) reportan dengue en Sucre esta semana. Lo normal para esta semana son unos 78 casos (INS).",
+    "fecha_deteccion": "2026-12-17",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZkxLX093MnZHNnRiTTl0X0F3cS12TFpfRXpOT05IY0ZYVlgtYV9FTGRfRlpZUEhwVFBvUC03M21PTHlPQUwwRHNIS3o2VE5GTFZsSGs1RF9ZRFhRWEVNdXNhTHNJdFB2bXR2TTctRWdpT0JidE9IenBRY1RIcEdfYXpLd1lMX3NiTmpReWxyRUgtLUhfTTk0cVdnNVhWZnppRVhHaVFrU2J4UXhVOWluZ0NjX2pEMEdXdDcxdmZvV0N1RFRSUFhzbW9TWG5LZ9IB6AFBVV95cUxNVEFhczRrZENENzc3R0t4TGtBQnhDaVltelgyNFp2a2RVenB5VS01Uy1DaURQN21CamhWOURIR0FncnQzcC1BZ1hITW9GMFFSN3NWZEFuWXA2VW1YRi13WjhQakxVbGNobE1mUFRFbXppM2N5U1c4QzU3V1pkYjdsMUktMUNoZ0VhSmdyR2l3UVNhR3R2UGppQ0xWbjI0N1A4VUlXOVd5Y1RXcm9vZjFHWTJPa3BoLUJQeDNHc0xDWTZTMjFYQjloZW1UZF9GcXBXT3hBT0JUYWFscjVFdVBtNjMxdGJIM05n?oc=5",
+        "fecha": "2026-11-24"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWFVjU3A0UHBVcjJjbjk4bTZiYXZfRl9FcHBBaG5mck45RkRYaGU5Q3pwcl85SU9DRXpmWTlRTG9NMnJpMnRvQmVITUplZ0ZmT01TS0Zxc2JWWnprU3VmRW5DZy1qWEl4LWJpc0tQYkZGSkhqT1RZdzR6cEZTMTdGRlUtUVlPVG5oNzJkSkN3NUQtRVlKb0hXempLaHJkSzVSU21yTnpuRnFfc0w4RjJRbGs0S0jSAc8BQVVfeXFMTjEzVDVxUHhDTUtHdEJJYjZpdEN1MFNXYTB4S1hmYTBWd0Zqa3lRZDFPdkszQTJid2lPd01mNEdLZXlvTzVHa2R4RjFBeFJzbUNCYWs4dzBtd3hQZ1FaVHBRN2JRU044dXlDdFNkVTNUVXZXSkdCbXZiajFOdnR6R1MxdWEzNHhtVjcyWURpNjR3VmhCdWw1R081ckpfTk1tZFlqRDAyRUFvVFNHaUEycXhQbGxXYVQyVmNVRjM5bloyMm9YaDM1ek5aX0hPVjIw?oc=5",
+        "fecha": "2026-11-21"
+      }
+    ]
+  },
+  {
     "id": "dengue-tolima-2026-s51",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -18,26 +44,6 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2RUaVQ4b0x5aldJNndkTEVabUpqeXY3SFZLellfN056TGEzamQ1WE9DNlhHZUE2SUdPNHR0MkYwa3FXN2RJYXk2c3ZUQkc3WFJaLTN0SWxmaGs1M29hZW42RnZnS2I4R1hmVm9PYzZURk8wck1VeHFCWGQtamZUcVVUbTNYYkFzLWhObDdoN0lZLTFtQlg5OHlUTm5kbVpVZzBDN1QxUkQ1eVF2Zk96ck9sV0s?oc=5",
         "fecha": "2026-12-17"
-      }
-    ]
-  },
-  {
-    "id": "dengue-sucre-2026-s51",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Sucre",
-    "nivel": "bajo",
-    "casos": null,
-    "esperado": 78,
-    "resumen": "1 fuente(s) reportan dengue en Sucre esta semana. Lo normal para esta semana son unos 78 casos (INS).",
-    "fecha_deteccion": "2026-12-17",
-    "municipios": [],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZkxLX093MnZHNnRiTTl0X0F3cS12TFpfRXpOT05IY0ZYVlgtYV9FTGRfRlpZUEhwVFBvUC03M21PTHlPQUwwRHNIS3o2VE5GTFZsSGs1RF9ZRFhRWEVNdXNhTHNJdFB2bXR2TTctRWdpT0JidE9IenBRY1RIcEdfYXpLd1lMX3NiTmpReWxyRUgtLUhfTTk0cVdnNVhWZnppRVhHaVFrU2J4UXhVOWluZ0NjX2pEMEdXdDcxdmZvV0N1RFRSUFhzbW9TWG5LZ9IB6AFBVV95cUxNVEFhczRrZENENzc3R0t4TGtBQnhDaVltelgyNFp2a2RVenB5VS01Uy1DaURQN21CamhWOURIR0FncnQzcC1BZ1hITW9GMFFSN3NWZEFuWXA2VW1YRi13WjhQakxVbGNobE1mUFRFbXppM2N5U1c4QzU3V1pkYjdsMUktMUNoZ0VhSmdyR2l3UVNhR3R2UGppQ0xWbjI0N1A4VUlXOVd5Y1RXcm9vZjFHWTJPa3BoLUJQeDNHc0xDWTZTMjFYQjloZW1UZF9GcXBXT3hBT0JUYWFscjVFdVBtNjMxdGJIM05n?oc=5",
-        "fecha": "2026-11-24"
       }
     ]
   },
