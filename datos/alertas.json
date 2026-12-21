@@ -1,5 +1,49 @@
 [
   {
+    "id": "dengue-tolima-2026-s52",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 228,
+    "resumen": "1 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 228 casos (INS).",
+    "fecha_deteccion": "2026-12-21",
+    "municipios": [
+      "Ibagué"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMU5CNi1ubUxsY0o0QUNCaFRsSGd1dTFZLUMyeGR1QmFpTHA4UUxyN3IybWdFOEdpNkNOc3dNUUdRT0hxRTZxZ1VCZVgwTXNvUktFNTFnOTJfYkluc0NtQ1FCZzZDNWhsbkFMSy1iQU9FRlBRaVYxbFY3YlZ1RjhqUEYtV0tCOVJWZ3c4YkhOQ1hJc3dBNk1fSFRKOWVLX3Z6ODcxa2J6bmFQMUROSFA0WUhEeTIzS2RzTm9ObUpJd0prOVJmZXZYMk03WGc3YUlsaGh2MnpRdS15Ty1PNEh4OHVR?oc=5",
+        "fecha": "2026-12-21"
+      }
+    ]
+  },
+  {
+    "id": "fiebre-amarilla-tolima-2026-s52",
+    "patogeno": "Fiebre amarilla",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "bajo",
+    "casos": 1,
+    "esperado": null,
+    "resumen": "1 fuente(s) reportan fiebre amarilla en Tolima esta semana.",
+    "fecha_deteccion": "2026-12-21",
+    "municipios": [
+      "Coyaima"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV19DSlQ2bTlNNk01LUZIRElLWlhSMkU4UHBhNGY0X0c4aUloSFcweGw4a1c1TzBoR2Uyc1N2eG9sdnpRSWtvZTZJUGNaa3F2LUlfbDZ0V1Z6d1U1cDNTSlE3M1VyYUNIQVhONHhURnFHSU1VbVJ5ZDlKbWQyN3ZtZzV5OFdQTFoxRnRKcmc3VV9rNm9yQ1ZV?oc=5",
+        "fecha": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "dengue-caldas-2026-s52",
     "patogeno": "Dengue",
     "tipo": "virus",
