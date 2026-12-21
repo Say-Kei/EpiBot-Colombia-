@@ -1,5 +1,27 @@
 [
   {
+    "id": "dengue-caldas-2026-s52",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Caldas",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 6,
+    "resumen": "1 fuente(s) reportan dengue en Caldas esta semana. Lo normal para esta semana son unos 6 casos (INS).",
+    "fecha_deteccion": "2026-12-21",
+    "municipios": [
+      "Supía"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd2tVVWFmZGhXajNvdGxvSUd6VnVmell4QjVNaDh6VG5POGYzZ25yLVVqOWJyQnFDdFJwSk5MX2w0UU51ZnIzY0M1REJWcTVjX3UxZERYb0g2bV9lS1Y2amxWdUk5WWlyZmxkNTE5TmxmQzYzYUg5ZlBXUEt0YXh2MGJfS3dYTGFPX3haQVNmS1FfbmtqZGxQaXJMYUdWZ096R3doTlVMamJxOWluRVNCNA?oc=5",
+        "fecha": "2026-11-30"
+      }
+    ]
+  },
+  {
     "id": "dengue-sucre-2026-s51",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -846,54 +868,6 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1lYLUM0QTFWMlVORWlROWlIRnhXQjl5aUpRS09pcmdxT2xBOVQxVDUzQ1QzcXFwRk1KTTVYMUxiY2ZYbHhBSm5pV3ZUb295Z0JYQWpDUjBBVmdfajktdVJaOEdfQ3dCV0NlQUxITG5GWS1DTmpUQUg1eS1ZbHBkZldHQldTODV2Vm1DUkYzMmMzTHpGZWNEWEVlVQ?oc=5",
         "fecha": "2026-11-07"
-      }
-    ]
-  },
-  {
-    "id": "dengue-atlantico-2026-s47",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Atlántico",
-    "nivel": "alto",
-    "casos": 3285,
-    "esperado": 191,
-    "resumen": "2 fuente(s) reportan dengue en Atlántico esta semana. Lo normal para esta semana son unos 191 casos (INS).",
-    "fecha_deteccion": "2026-11-20",
-    "municipios": [],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYWNmcmpERkZSODNFSVlCMVN0b0ZkSmlMMi1FMjF4ODNYaGhveEdWeUhlNmJsSHRKMjZ6dW9IUnVtbERDbzVVaGkxUW1PLUs2NER6UVpSZWF2bTFQWkRydm9qYko4ZU9LQ0w2X0JtaE1JMU16bEJwU1NLZkJvZ3FCV05wcG96azVaYkJoYi1pSEZLUnB5WHc?oc=5",
-        "fecha": "2026-11-17"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaTNwbF9ZbG9SX0UydFNSQ01Vbk1qZWhIMnkweERLNU5uRXFyVHkzNWpQWU1xTjRCdkFSQjZvdkkxaXJReXg3QUJsOERVWTdKWGU1UWhSb19GVjZ3ZFBhQlI3TTVJOXVkSnhRWnlYTkxJSmE1QTNxWmRnWVctdF9KUHgzMjBraUVDTlNCNTBYeEk3TVNvZnBfb3pvampZbVlFdVdZLTFNaFhSWm9rOXYxcGJn?oc=5",
-        "fecha": "2026-11-03"
-      }
-    ]
-  },
-  {
-    "id": "malaria-valle-del-cauca-2026-s47",
-    "patogeno": "Malaria",
-    "tipo": "parasito",
-    "departamento": "Valle del Cauca",
-    "nivel": "bajo",
-    "casos": null,
-    "esperado": 20,
-    "resumen": "1 fuente(s) reportan malaria en Valle del Cauca esta semana. Lo normal para esta semana son unos 20 casos (INS).",
-    "fecha_deteccion": "2026-11-20",
-    "municipios": [
-      "Cali"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOcE5uUXdGS2NjR1hJekM4UzJMREVDczhyWjJCSWZZVEVkZjlQdHpQZzZ1ZUhiT1NzVkVDN25oUUwtTDB2NEpOSmNCZVljblJOR0FSV25IZlZUZmszZGlKb2xSRjhmOFZwZUR2a01NZEUyd2NncXg0c0Rqb1BVeU0zenJxMEExRWZOdldXRGF2UjFhRjZXXzFaSXhHR2dzaE4yWkVJYWFHQnhaNTFmQ2RxSTJhVTVTUk56ZjRfMW92am5xZlVpUklmSklNZEhLbGxnR3ItTXNuRW4zNjNBSTUxcmZxS2tKMHRvZ3NWcURnNlZqR240c0h1WEZzem1HTjI2VTdTcDZNVkwya25ka2lxX01McEFDa0NkRzFXanRuRnlLUTgxellMOFRB0gHEAkFVX3lxTE16eWRBbnA2VklRTzlUbEdocy0wVEtBZGo3dGhfcWtmRklxSkhaU0d6ZlBlWWtPY2tNUVNEOXM0TjNyUHRLNTM2SEt1UzBBOG9nUThZVDVZdlVqME5jVFg0VEVrYmNIMV9wejRaaWRaRlZyUVVxNU9ZR3dVbWo1eWJDRXJvMnV1ZTFJT3ZCVVlyWEhNUk12SVlHZXJxUjB4Um1xdjZmbHNKSjBfMl9HWk1LUWt3dS1BTXFZVTZxWV84ODRrS28wSUp0ZFh5ZzBkM01mX0FsaWlaZDhlMFRwTkVuYXVCRlFYc3dxTVFtYzM4cDJVMWExcUM1VUFRNXVNUzhYOGpVdXB2dk9DY1g5TU5pU1VHcjhCNUEtTmo1bk9BS183UjRsV0xRQXNXVl9WMHhxRXdJNUVoNEo5cjlvRENCems1Qg?oc=5",
-        "fecha": "2026-11-03"
       }
     ]
   }
