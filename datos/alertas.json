@@ -854,25 +854,5 @@
         "fecha": "2026-11-24"
       }
     ]
-  },
-  {
-    "id": "dengue-cundinamarca-2026-s47",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Cundinamarca",
-    "nivel": "bajo",
-    "casos": null,
-    "esperado": 104,
-    "resumen": "1 fuente(s) reportan dengue en Cundinamarca esta semana. Lo normal para esta semana son unos 104 casos (INS).",
-    "fecha_deteccion": "2026-11-22",
-    "municipios": [],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZmpzbFRRNm9OMVBWbzBFRUVfMUczMGhOTWJWWEpNQTRKemprWHFQeDhhaUltVjB5cjcxZFFtX3lham52T0RXdWJzUlViLVpYN1lLRkNidjR0d1ZlSFZ2LUR6ekl6bmZvUnJrcXAwcUtsbkJIYVBiRG9PcTRNX2tiWG1oQzF5Mmt0Z1lMaloxeTVlZDFlcjdSVXl3N3VTam5IdUF4M0RKdjhJcmJOR3QtRGtvb3hNOE9DRWNLd1VwM2pJd1E?oc=5",
-        "fecha": "2026-11-19"
-      }
-    ]
   }
 ]
