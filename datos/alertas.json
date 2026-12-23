@@ -1,5 +1,27 @@
 [
   {
+    "id": "dengue-risaralda-2026-s52",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Risaralda",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 32,
+    "resumen": "1 fuente(s) reportan dengue en Risaralda esta semana. Lo normal para esta semana son unos 32 casos (INS).",
+    "fecha_deteccion": "2026-12-23",
+    "municipios": [
+      "Dosquebradas"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzVxZFJSZ3RhZGQ2bGVULWRCY3JiU1V4b1FRNlh5eUFDbEpUMy1OVGVjMkJXa2NKSEEwTi1NSVJfSUNLSkJ4WFZaTnY2dV9jQzhkU0xtSjFxajBJbzB4SDhSTkdZNU1NRU9mZEUzN2RwNTVXSEtpWHhaUERGSW9PVm0zaU1ZU2tPdi0wZw?oc=5",
+        "fecha": "2026-12-23"
+      }
+    ]
+  },
+  {
     "id": "dengue-tolima-2026-s52",
     "patogeno": "Dengue",
     "tipo": "virus",
