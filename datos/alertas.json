@@ -22,6 +22,34 @@
     ]
   },
   {
+    "id": "fiebre-amarilla-tolima-2026-s52",
+    "patogeno": "Fiebre amarilla",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "alto",
+    "casos": 1,
+    "esperado": null,
+    "resumen": "2 fuente(s) reportan fiebre amarilla en Tolima esta semana.",
+    "fecha_deteccion": "2026-12-21",
+    "municipios": [
+      "Coyaima"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV19DSlQ2bTlNNk01LUZIRElLWlhSMkU4UHBhNGY0X0c4aUloSFcweGw4a1c1TzBoR2Uyc1N2eG9sdnpRSWtvZTZJUGNaa3F2LUlfbDZ0V1Z6d1U1cDNTSlE3M1VyYUNIQVhONHhURnFHSU1VbVJ5ZDlKbWQyN3ZtZzV5OFdQTFoxRnRKcmc3VV9rNm9yQ1ZV?oc=5",
+        "fecha": "2026-12-21"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLczNPajV4aTk5bTYtd0VXaEFGVDlERkJ3ZzFNT1pqSTBXbVhWbXotaGZqeXRTWXBnQXpUTjVCM0dENlRRY0ZIaWlnYlpDQ2g1cWdrVElBRWloOWpzaWUtaTJfTXI?oc=5",
+        "fecha": "2026-12-21"
+      }
+    ]
+  },
+  {
     "id": "dengue-tolima-2026-s52",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -39,28 +67,6 @@
         "nombre": "Prensa",
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMU5CNi1ubUxsY0o0QUNCaFRsSGd1dTFZLUMyeGR1QmFpTHA4UUxyN3IybWdFOEdpNkNOc3dNUUdRT0hxRTZxZ1VCZVgwTXNvUktFNTFnOTJfYkluc0NtQ1FCZzZDNWhsbkFMSy1iQU9FRlBRaVYxbFY3YlZ1RjhqUEYtV0tCOVJWZ3c4YkhOQ1hJc3dBNk1fSFRKOWVLX3Z6ODcxa2J6bmFQMUROSFA0WUhEeTIzS2RzTm9ObUpJd0prOVJmZXZYMk03WGc3YUlsaGh2MnpRdS15Ty1PNEh4OHVR?oc=5",
-        "fecha": "2026-12-21"
-      }
-    ]
-  },
-  {
-    "id": "fiebre-amarilla-tolima-2026-s52",
-    "patogeno": "Fiebre amarilla",
-    "tipo": "virus",
-    "departamento": "Tolima",
-    "nivel": "bajo",
-    "casos": 1,
-    "esperado": null,
-    "resumen": "1 fuente(s) reportan fiebre amarilla en Tolima esta semana.",
-    "fecha_deteccion": "2026-12-21",
-    "municipios": [
-      "Coyaima"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV19DSlQ2bTlNNk01LUZIRElLWlhSMkU4UHBhNGY0X0c4aUloSFcweGw4a1c1TzBoR2Uyc1N2eG9sdnpRSWtvZTZJUGNaa3F2LUlfbDZ0V1Z6d1U1cDNTSlE3M1VyYUNIQVhONHhURnFHSU1VbVJ5ZDlKbWQyN3ZtZzV5OFdQTFoxRnRKcmc3VV9rNm9yQ1ZV?oc=5",
         "fecha": "2026-12-21"
       }
     ]
@@ -635,109 +641,6 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVW8ycExCaHljTm1JV0ZrajhGMFo2N2g5dEpCNVZEc1FBa0ZCb29wX1JpNUtkbC1DUlR6UWxyZjVObzI5TUo2ZmlvSFRqRU5HZnU1TmZ3RW81T1I2V2hma0hzV1ZYYlVuenMtZENRNEg2Z1NKRFJYMVRlYzA5YnFkeDNPQi10aU5vVXpjdlMweVEtTUpGNl9wcGdLTnZUUno5b05fZTVXdkszNTM1MGlTZldBZWNiTl9PeDVIcUQ5eW1yaTZGRXV6OFRpMmxHOEtrT2hJZnlVRXBBTFlwaU0wblZ2ZThPZnJab2dQOUFB0gGCAkFVX3lxTE9tX2QwNUdVMUVya0dRREZ4eUJCRXJlaFFVbWE1Q0htSF8zQ0pjbE9pUTVqSElpZFJzUWoyWnhoeC1raVgxbFFQUmx6VHIycVpiZFNpamUwV2I1Z05fNDZtSzQtdXJPbnNWRjdyQ1ROR0k5V1EzcHVudW5jTUdncHZKSEVkcTROM010UVlrUi1EUW54NjZ0ejcwV2RVeHcyTDQwdUdQLUhYeHotU3BxVkNHQ2gzVmh1SmNHUEJQYVdmdllEUm1DdG00cmFiLTVBMExxUHRPS2NMbEtvVW1oWHQtczdodWZUNUpUZnQzRkRtMnRraHhjb2NsTEVyT3N2SVlkZw?oc=5",
         "fecha": "2026-11-25"
-      }
-    ]
-  },
-  {
-    "id": "dengue-cordoba-2026-s48",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Córdoba",
-    "nivel": "alto",
-    "casos": 2,
-    "esperado": 129,
-    "resumen": "10 fuente(s) reportan dengue en Córdoba esta semana. Lo normal para esta semana son unos 129 casos (INS).",
-    "fecha_deteccion": "2026-11-24",
-    "municipios": [],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRUZzMEUweHRQeVJLeGhPOWtPTThOS1k5VGFvbElESlNJUFlsNTJGYXdZNklMUms2R3JBSDM1NXFnbkVYMGJZVmhCbm1xaEtLU0dzNmlTRDJCcjN1MUstbE9rR0dzbmk0ajctYmhveTlEdng5Q25HeEpURUhOUTk4cU50dkR6eHVBWUpLSlBPWVFDYVdTaS10VjExMjYtdldkM0VoVFpqc09WTnRZcmxFMjZXN0JrWm9oRXNxZ0c0cXgwby1mbURyV25namtIblNUcjJB0gHTAUFVX3lxTE1FRnMwRTB4dFB5Ukt4aE85a09NOE5LWTlUYW9sSURKU0lQWWw1MkZhd1k2SUxSazZHckFIMzU1cWduRVgwYllWaEJubXFoS0tTR3M2aVNEMkJyM3UxSy1sT2tHR3NuaTRqNy1iaG95OUR2eDlDbkd4SlRFSE5ROThxTnR2RHp4dUFZSktKUE9ZUUNhV1NpLXRWMTEyNi12V2QzRWhUWmpzT1ZOdFlybEUyNlc3Qmtab2hFc3FnRzRxeDBvLWZtRHJXbmdqa0huU1RyMkE?oc=5",
-        "fecha": "2026-11-24"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTXBPN1FFQjdFX0RWajNnbjdraVlkM0RIS2hnZ1pHemVBTUdGUDNSQ2hCR3dtdHRheTdzcGMxdHRua1pwdlktTk5GZkxiT25jVkpHdDZqUDNkQVpzSFBXOGNBbTlqS3ZBcEF5dDRrX1h4ajhHUVg3NEdGd09XSmdka3JDSGE4T1FIZEFab2FPQWVfVmExY05vbUtsR285WFRVOTBzRmJVV1RXR01Gb2xsMEF5Ump5UUJXZi1OUTZnY0ZBUnNmUzRpZw?oc=5",
-        "fecha": "2026-11-24"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOS1FIOHI2VVA4R1g2bUJkb3QzcWdmc25qZmFiMzNUYmpLaHAxVktfTlBNNnlHOUVDVkJyLWVuN0kyX0RxVExhOXNuVllJSW56ZTBJbUdvTjVjNnJ5b0gzUFJYZl9hdnA1UmxmQ1BodUxoUGttRmJuZTA3RGRhVDh0MGp6NVFyemlkME43WEhIbEJtaTBxNkVaUlhBM2lUTDFGUDdNTnpvU2tuVU1FdUpDMFFlcEl0OXdJbWh1OVh4VQ?oc=5",
-        "fecha": "2026-11-24"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRTVJOUJPWVlOXzYzWGN0bGh2VGJPQlFwQWc4NUZQUjRjY2FISk1qbkVTRm5YcDBrRVVkcmRUTTVEblRzRENUelVwT1JJYUo4M0tOdEdEQ3ROd0dVQ3A0X1ZhTjEyWnZ6WHo2MkZ0R19yMVN0TlJlbldxa3hQbWhOZHRvT3AwQm5xME5oSVZXUnBpRmlmVTdKbmVn0gGfAUFVX3lxTFBLTWF6MFhaQ2xRVEo2YVNfbkZjcEp2VjNwSjl6SHhtTWtxYzRtekx3N2xSNTJRSWJCcXNtbHo2Y0swWGpEcklRTjNfR0F3ckZrdHBrbXJzVDVrUkE5SzkycUdoNDZhbXlaM0tKMnhBa1NrNU1keGo4LWh5SDlBc2loNGF1VTE1WllMNWNnM1FUUVliZmtOTDI4RXA4SzJtYw?oc=5",
-        "fecha": "2026-11-24"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRFhSb3B3MjAwRTF4emlLb3RIdDgzZE94NnpueEc5NWJLWXU3N25uM21lc2pfakZ0ZWpBRmczU0pOVEMwa290eTRXc2pBSmNxRGhXU0hfMjVvMXlUSVk0LXR3Q041TVhuZW1kQnZLb0pObDRJcGhhM1gxLW1ncHZDbXFGeGhMQTBOUW5oLU1xcVdSNUd0LVdQeG0zNGZ0bHNmeV9JcGE5UTRjSVFKRlZ2bFNyYkpMbkN1eEhjenlIdFhESmdGYnNsYzBDTUpCa01ndmU2MXZ5bHc?oc=5",
-        "fecha": "2026-11-24"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS01hejBYWkNsUVRKNmFTX25GY3BKdlYzcEo5ekh4bU1rcWM0bXpMdzdsUjUyUUliQnFzbWx6NmNLMFhqRHJJUU4zX0dBd3JGa3Rwa21yc1Q1a1JBOUs5MnFHaDQ2YW15WjNLSjJ4QWtTazVNZHhqOC1oeUg5QXNpaDRhdVUxNVpZTDVjZzNRVFFZYmZrTkwyOEVwOEsybWPSAZ8BQVVfeXFMUEtNYXowWFpDbFFUSjZhU19uRmNwSnZWM3BKOXpIeG1Na3FjNG16THc3bFI1MlFJYkJxc21sejZjSzBYakRySVFOM19HQXdyRmt0cGttcnNUNWtSQTlLOTJxR2g0NmFteVozS0oyeEFrU2s1TWR4ajgtaHlIOUFzaWg0YXVVMTVaWUw1Y2czUVRRWWJma05MMjhFcDhLMm1j?oc=5",
-        "fecha": "2026-11-24"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaGl2ZHZESmtjT3lMNTlXYlFISkVuMEhuX25BR3liMjBFWHQ1RGU5RWJYR1llMDFtSVR5U28xZUh5THJVaU0xam5PSkJuU3M0U2VxQ082MGFNRVlzbUNmOGdQRmU2U1JBTkRwN2hzOGxHSzZ0VmFRT3ExWnFlYnpVSFZmczZCbms4dFRYa21iLTU2UkZ2Vy1ZM0dCaW1HUVkwRTR1NWlDUmpDZzN2d3fSAcgBQVVfeXFMT2QzQ0VGcDg2SURRVHpwbENMWEZFdUZjVWVGMkZNQmI3OEpuQllTVlhwcW54ZnhWODV4bXNWUm1MV1lUbFFKdHh3THYxeXljUC1Jak83U3NyZmFQRU14dWYxcExHWTdWbnh5UURPQ3VFaTB5cTFES3Z1SEkyQ0VEbzZJbEhVc2swWWxoQW1yamllbDZxOFBWNGxNMTBpWkx5LVE3djdPcXlRa0dlS1BEcjd2WFZ2c3FsMUJZbE93ajRHeHMwU3p2ZzU?oc=5",
-        "fecha": "2026-11-25"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZTBySlliSXNGLVppRWh6SDZwdENHTVZKR3dUSWV3MXZlZWcweUFiTWRWZXp3YjRzRThZdmNFVmctTllnQ3Y2bHBHMmdRaENKU3I4TDlxWHdmZ3BabDllaTAxVW5HY2ZNSzZueEZfVzRYVHBneWNxZk1wQ25xMTc0QXE5WnZtRDZwRHNNaXN0YWthdw?oc=5",
-        "fecha": "2026-11-24"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUZMOWFFUWpNQzB0aGhTWlVfWUk3dmZvbDVXRDlRSk1QOHNiTndheFpzcUhWU1NqVkhFTkFwbDNRRXBSNUdpLTJhTE80RnVVODc3VnhVaTNzbFpfVlZVRU9xRzBHMHZRN04wbEpDUTZwS2FRTHZkUXMwakM4UExFMUhMNA?oc=5",
-        "fecha": "2026-11-26"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU1B0NVFXaFdmOHNXT19CcHc1WHBtOUg0MWFHMFhkSWs3UHFLUUtJN0thSXBULXprXzJVV19GREljSlhmNzItUE15ajNHN0hkaHVMdDEtRjc3cGZwVGhoUk52czVPYXN0RnpGbE9UWW9wTUdMRDZHcEVUYk00c1llQWluZ082c09Fd011NHJVTnRnY04yb3BrdDI3VEo?oc=5",
-        "fecha": "2026-11-24"
-      }
-    ]
-  },
-  {
-    "id": "dengue-tolima-2026-s48",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Tolima",
-    "nivel": "alto",
-    "casos": 3650,
-    "esperado": 254,
-    "resumen": "2 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 254 casos (INS).",
-    "fecha_deteccion": "2026-11-24",
-    "municipios": [
-      "El Espinal",
-      "Ibagué"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTc3VHZRNHRYYWM1R0JjZnNZdG9WcEdQNjNTWGpSUDF3QXpaWmRzZi1GMzNvWVNFR2V6ZUt2NUtlWHd1N0lmMW1oTXh1bU1wR2FySk9UbHFuWEphdTlHcjBYMXExTHZUVDlIUUNMdGJTaHM0X29UcmtvMU92MnpWRzdzNXBwakZBX2c5b1BseVExYXRRVHZDbWZXQ0tSZXlHSjdmNVh5OTgzekVoS3d1MnB3X3dva3NxRmd4UTlhdmZEMmZpWnA0NVlfZUY0U0NCSjZxNzdn?oc=5",
-        "fecha": "2026-11-17"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSlgtSzdOWmtLVUJhTTZlclU0ZU5feGk3aVVhLXpyVHhtRmxoVlpnaDRsdzNvalhMV0g5SEZEcDRZTjBrVGdyTzF3UjFyd2NQSEhMRGNPNEJVZGRyNU5NM3RFckpoalczbmsxd3NZa2xiUjJOZGc3M3BxVnE3MmJlTDV6RFYxRTdab0t2TXZMdFptRS1acDYtWTFGLXVSaFBNQXhYY3k3MlVFdTJtWHRYekhnejZHdUlPVTJz?oc=5",
-        "fecha": "2026-11-19"
       }
     ]
   }
