@@ -617,51 +617,5 @@
         "fecha": "2026-11-26"
       }
     ]
-  },
-  {
-    "id": "dengue-cundinamarca-2026-s48",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Cundinamarca",
-    "nivel": "alto",
-    "casos": null,
-    "esperado": 98,
-    "resumen": "2 fuente(s) reportan dengue en Cundinamarca esta semana. Lo normal para esta semana son unos 98 casos (INS).",
-    "fecha_deteccion": "2026-11-25",
-    "municipios": [],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTRzUWF4U1lYY0pja1gweUQ1WHFYd1lYajFhcnhyNmRxNy15NFhMd0s2YV9aQksyVHhfcndKeUNyTXRMbXlUNUgwV05Md25DOGltekdvazNyTjdLOGNQRnVYeF9TdWdzUWhSTGJvQi1aZ05JVDQ5VkVrZlZHQnFiRk94TkdqOWVMMm12LWE4RU5lbmZJeTItM2sxLWJIcHdB?oc=5",
-        "fecha": "2026-11-11"
-      },
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTzU4YTdocjZDOEZqZFplSmZUZkZEZThiZmRUVDBKUUtEbzJWSS1yMjBRUFpHTkRacWxJZEJkNE9HdDhkOXd0dU56UEdrcTM3OVFLVkVUN3ZMTktFMDBhaVUtcGFmSEI3NUFoQ1V6MzVsUTZxUHVRaUFEYXRITDVnY2hmbFl2cklSVlh4bkp5X2pPWFZvMm1XM3phNkMyd1d5ME9FYkNMeGhKUXZKM2xoV09WQjluNWk4WV93dFlXVTV4NHF1b1dhOGkwak5sUQ?oc=5",
-        "fecha": "2026-11-19"
-      }
-    ]
-  },
-  {
-    "id": "malaria-choco-2026-s48",
-    "patogeno": "Malaria",
-    "tipo": "parasito",
-    "departamento": "Chocó",
-    "nivel": "bajo",
-    "casos": null,
-    "esperado": 463,
-    "resumen": "1 fuente(s) reportan malaria en Chocó esta semana. Lo normal para esta semana son unos 463 casos (INS).",
-    "fecha_deteccion": "2026-11-25",
-    "municipios": [],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOVW8ycExCaHljTm1JV0ZrajhGMFo2N2g5dEpCNVZEc1FBa0ZCb29wX1JpNUtkbC1DUlR6UWxyZjVObzI5TUo2ZmlvSFRqRU5HZnU1TmZ3RW81T1I2V2hma0hzV1ZYYlVuenMtZENRNEg2Z1NKRFJYMVRlYzA5YnFkeDNPQi10aU5vVXpjdlMweVEtTUpGNl9wcGdLTnZUUno5b05fZTVXdkszNTM1MGlTZldBZWNiTl9PeDVIcUQ5eW1yaTZGRXV6OFRpMmxHOEtrT2hJZnlVRXBBTFlwaU0wblZ2ZThPZnJab2dQOUFB0gGCAkFVX3lxTE9tX2QwNUdVMUVya0dRREZ4eUJCRXJlaFFVbWE1Q0htSF8zQ0pjbE9pUTVqSElpZFJzUWoyWnhoeC1raVgxbFFQUmx6VHIycVpiZFNpamUwV2I1Z05fNDZtSzQtdXJPbnNWRjdyQ1ROR0k5V1EzcHVudW5jTUdncHZKSEVkcTROM010UVlrUi1EUW54NjZ0ejcwV2RVeHcyTDQwdUdQLUhYeHotU3BxVkNHQ2gzVmh1SmNHUEJQYVdmdllEUm1DdG00cmFiLTVBMExxUHRPS2NMbEtvVW1oWHQtczdodWZUNUpUZnQzRkRtMnRraHhjb2NsTEVyT3N2SVlkZw?oc=5",
-        "fecha": "2026-11-25"
-      }
-    ]
   }
 ]
