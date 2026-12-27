@@ -1,5 +1,33 @@
 [
   {
+    "id": "dengue-valle-del-cauca-2026-s52",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Valle del Cauca",
+    "nivel": "alto",
+    "casos": 50,
+    "esperado": 576,
+    "resumen": "2 fuente(s) reportan dengue en Valle del Cauca esta semana. Lo normal para esta semana son unos 576 casos (INS).",
+    "fecha_deteccion": "2026-12-27",
+    "municipios": [
+      "Cali"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON01FZU8zQnF4ZHlqd1pFMS1mWG95dkJOdEZoaXdHdG5WeWNFeHFlcFdoNXM0bEZ4NmpYSWkxS1RyUUszbkhacUpLX2RCYmY0SEQ4V3RHVTBIQVN2TjNjd24teXFQU2VjajRUYmF4aXZzVnY2WlVJdVhlSno3QmpMMkJpdDdnSE02X0pfa251c2dVNnBral9xMjlvdkRHNFBDQjhNajJRcDlmUTYtQlE?oc=5",
+        "fecha": "2026-12-26"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTmJqVjdJeGZjczB5bHVGWFFiZ3RzaWZRNlljLVRkblM5ZkszdkpCTW85elJhdEhWZmdiYno5UmFNeklqNWl5S3N0aEJPSmVjTG90NTlVSk5JS0pOLW1MWDhsU011NkpYTWpIV2FGajNOMVVERTBmTmdzTTdjcXNWWXN4azRNZlpDSXZTR3BLZkltdEhBaGRmd0FwZG9nYjliSEY4Vlp2ZkxMU0E4bkp6eDFYR2ZzSW90X2pXUm9URjBIc0YxYWJEUVhxbWlnUEVLZExYNjFlUFBkY3lFMlhGcGdR0gHnAUFVX3lxTE5kclBhSFRna0g2MmJBRFlpenplLVotNlJqQjlsNWx2ZmlMTmQtSmNxaDVMYlltQzVXSlJZZnNxZVU4UXBTdmJwU3J3WGtMWTlmWGhVVUJCZmxUWFo1NkRDOFZmbGRkcjI2UHBBOFNxbnl0WExCWkpndmFxMW5ib3FMU2NaOEMxbVkxd1ljZmVMVS00UTR0VjBNSU5ycWVVcFBESVJUTHZtOEFBNm9zakVMeEhSc01Pa1NCaHZULThzcGxyejlWZGRsckVKT3lZSU1FQ1E1NTZrMzVEamRDaVBYcm9kYzdLSQ?oc=5",
+        "fecha": "2026-12-26"
+      }
+    ]
+  },
+  {
     "id": "dengue-caqueta-2026-s52",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -595,26 +623,6 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjcXdqaE9kbFBzVXRLVy1oMDVQQUI4c2dQSlhOcnRnX3Y2YS0xY2t4eXhCRXpGUk9KVnNYdDlxX3VXQTNnbXUtVWNRU1dDZkVOWElQSHZmWFhJY3M3MkZhNmlNc0VpRTlHZWd1QmRB?oc=5",
         "fecha": "2026-11-27"
-      }
-    ]
-  },
-  {
-    "id": "dengue-cesar-2026-s48",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Cesar",
-    "nivel": "bajo",
-    "casos": 7046,
-    "esperado": 95,
-    "resumen": "1 fuente(s) reportan dengue en Cesar esta semana. Lo normal para esta semana son unos 95 casos (INS).",
-    "fecha_deteccion": "2026-11-26",
-    "municipios": [],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOY0JEM0VZb18yNklVYld6QkdUb2x5blNKOFoxdzludGROSDg1clVYaWdzSTRJM00wcEJqQ056N25fbHZrN0xpeTItcnpmcEJBb1Rzb3J2OGFTa0hzY3ljeXQ0am5FQWZlUEdVX0RiNVo0MnNxNHZiMTVTZWRYUWJodTEzVkttb1l1MUNMV2xwUy04NlU?oc=5",
-        "fecha": "2026-11-26"
       }
     ]
   }
