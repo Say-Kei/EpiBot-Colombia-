@@ -1,5 +1,71 @@
 [
   {
+    "id": "fiebre-amarilla-tolima-2026-s53",
+    "patogeno": "Fiebre amarilla",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "bajo",
+    "casos": 1,
+    "esperado": null,
+    "resumen": "1 fuente(s) reportan fiebre amarilla en Tolima esta semana.",
+    "fecha_deteccion": "2026-12-28",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblo3ZHhpd2NtaFRQTHBtMDE2SkZ4WlhJNWdxZmlsTDdBa3F0bE9BWDAzZHROMUNZcDFDVUxnRE04SkJuVHBWLUJIRVVoUnlNOTUxY2NVMmZvSndEU1Z4ZHEtS3pYNFlqdlJnLXhUeWpzbTcyd1ZuUXBlbU9Laks1T1BwU0U0bVI3T2toQjNxMTFqcjNndW1pcjdCdFdzRHN2UFFZTjVjdlZmYU9mZU50enkzeHh5UG54QVIxQkJMNDluNU94X3VZeUdzX2g2Nm5aNVpBd1BlbnbSAfMBQVVfeXFMTUZJbU4zTFZMbVVwRFZNbjRGekJsWG1GRm95SkpPWWo3X25Ua0htakNpLWlUSndoUzhzUHNHNmxQYWZBam1paTZ2ajgzSGgybEV3cXd3NjFTUjJSSHZHckJjYWFCV0VvcnQ5MlVqR3hJQk45bTg3ckRCTkZQLWtzdkR4Tm8wN0VWSXFXQ2FpV01KQTNRcERpaGcwVHNLWGNxVThJTlZHNUEzcVdRdndrWW9CUG53VXBueHZHSUJMaV9rRVRNb2VQcGNiTGRyWEEtXzJsREY3Y1NuQWp0RGl5dE14d29sbWI4VmVMWmViSWVOUDdR?oc=5",
+        "fecha": "2026-12-25"
+      }
+    ]
+  },
+  {
+    "id": "dengue-valle-del-cauca-2026-s53",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Valle del Cauca",
+    "nivel": "alto",
+    "casos": 1400,
+    "esperado": 22,
+    "resumen": "5 fuente(s) reportan dengue en Valle del Cauca esta semana. Lo normal para esta semana son unos 22 casos (INS).",
+    "fecha_deteccion": "2026-12-28",
+    "municipios": [
+      "Cali"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUWxKTXV5TF9PZE5LSjJDN0VVQzdQTjBFNmQwTXBGRHIyMWQ1S0g3WHJjOGhHTU5XWTF0RXlEb2J6N1hLLVNjWFlWcTFHV0swMHhzaXpiMzlEQmpxckhwR0xfdl9kMzluOEVacWtqQ01Pd1lQa3N6UjZpbWxHYndvclhoQkZoSjQ1RXVPazFwLThndTZRV09OT2p6cEZ5TXdqblBjenRVQVRaZ1RnS0xhaXEyQ1MzQmfSAbwBQVVfeXFMT2c3UWZaSlhBb2pTTk1NZ0w4Nkk5QmtTbHUycWRMdEhxakZhZFptRUZFQ0YxRWE3aXNCZXBFaVZCTTlrdlFYSVIzOE00c3FXUEU3MmMyM1VMZEpnaUJyUGM2WkVJSXlkTXg2WHBvb09MU2FNZUdMT2xtRlZZUUlZcDYzZ2JNclRwRjV0aHpiX2RkcGJKWUZXLS1RcUs1aGN3SU9lTThPcUxPQlBqWWkzRjNrTTk1Tl9lT0dUNl8?oc=5",
+        "fecha": "2026-12-28"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uNWlKdWZXNzdlNEVZVE1QejFZc3ZXb2VjdjNtalJpb3JLUzFoMTg0WlNpdTFqZjc1ZzMwbUpqQUVha082UUhGYldxTFF0Z3BXSVBsZnFFbG9HN0t4UnFiRTdaWWxTNDNUNzBHZXJKdDZBZkN1TUI4Q21sV2dZQdIBgwFBVV95cUxNc3VGWnBNZk5saDdwcS1QUmlPQXcxQWcwS21ab3pWMWlpUVlJSndjS0NrSlAtNjBlaE9udm1wcW1BdFc4blFOWC1DX2FfdGxNcEZFV2p3dzJ3ZzdSMndsVzlMaVJ1Q1NkV2dFcWFRUmxPN0RUZlo0ODhTcDFUZFNQZXVYMA?oc=5",
+        "fecha": "2026-12-28"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbnlFaC02TENSZ0c0dDliY2ZEYlBOc293ekpJYWJVZnJESVRjZFRvaTRGU3BHdWxudXNaWHE1MmxGcGZBUDVhbzI2RXltM0pmOFUtUHRwSnI0clFJbkV3VTBzbDZtSkJUbDBsV0FvTndwYnU0ckVFX0FESjNJNTQ3UTZ0ZlgwdFZ5MENGYWRGYi1KWVdNMnpSLWxJS2hoaDdfWlVkYkJ4VG91ZEZrWkw4b3EzSlhrWjBTU1ZVOElVa0VLb2dmbzBHaTN1OVNSUktXSXQ1bFd0Y2prQkE0VHZqSkJnRHFkRHRyX0o0?oc=5",
+        "fecha": "2026-12-28"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdmdJYkU3a1NjVzNDak1JTEgwWVg3V3E2RHZxcnVKeGVRdGxPckJlNG1OX25POGtjeXBXTEE3M2lwaXNwUi1xQm91bktMd3RsdEJWUHl4M2pTVzZEUzRGR3B5Ty1BZ1JZblhyTU5QajRSXy11TmVzYUNjQmhVRHgwOXRVUU83NEt3c2VEWHlDSWN6ZmZCZ05Fc1huVE5zajVLMVpiWWt4Q1A2UG9JRE1DZ09vNDlKX0VYa3FmeEJUVFlzaWo3a1pPWHBaS2E1eWF1VEdtV2JXdHNVQlZvTVpJdzhqM282aTZ2S3c?oc=5",
+        "fecha": "2026-12-28"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeno5ektnY3p6Z1BTbnpCS0hFdWkycUNBTERiRjRXX3ZFN3ZvbFp2RXdTUWVlWThUZldEbV9QcTN4akFBcE96SnVETG1WTHRZcVNzN2JnOFZndk9GWlNySWdPM3NRd3Y2ZTBfOGd2cTM5YjQ1NGZ0bk5qalZWZlItTHp3?oc=5",
+        "fecha": "2026-12-28"
+      }
+    ]
+  },
+  {
     "id": "dengue-valle-del-cauca-2026-s52",
     "patogeno": "Dengue",
     "tipo": "virus",
