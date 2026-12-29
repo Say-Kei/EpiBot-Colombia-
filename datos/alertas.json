@@ -619,28 +619,5 @@
         "fecha": "2026-11-13"
       }
     ]
-  },
-  {
-    "id": "dengue-bolivar-2026-s48",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Bolívar",
-    "nivel": "bajo",
-    "casos": null,
-    "esperado": 340,
-    "resumen": "1 fuente(s) reportan dengue en Bolívar esta semana. Lo normal para esta semana son unos 340 casos (INS).",
-    "fecha_deteccion": "2026-11-28",
-    "municipios": [
-      "Libertad",
-      "San Pedro"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd29pQktCR1FWNzZtZ19ITE1wN0xKbGxHVDZFY2RXZ0RWV2NkQlUyazlzMDFlSDVPc01Zd3JSOXdWZS1nQ24zU3F4LXJEcjUxNTBRdnp2QUJEaVlfYk16ekxiZXNqVjVtY3VBWWhzWThrUXE4LU9YTmNxZ0Z2RERRZU9ndnYwa3JTOEFqX1ZjRm9JMEM4REFLVURjbGc2azREZHpHOUQ2R0RVTEJRUlNhSWZVN0ZRTFE?oc=5",
-        "fecha": "2026-11-27"
-      }
-    ]
   }
 ]
