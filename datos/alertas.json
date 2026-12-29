@@ -1,21 +1,47 @@
 [
   {
-    "id": "fiebre-amarilla-tolima-2026-s53",
-    "patogeno": "Fiebre amarilla",
+    "id": "dengue-cordoba-2026-s53",
+    "patogeno": "Dengue",
     "tipo": "virus",
-    "departamento": "Tolima",
+    "departamento": "Córdoba",
     "nivel": "bajo",
     "casos": 1,
-    "esperado": null,
-    "resumen": "1 fuente(s) reportan fiebre amarilla en Tolima esta semana.",
-    "fecha_deteccion": "2026-12-28",
+    "esperado": 27,
+    "resumen": "1 fuente(s) reportan dengue en Córdoba esta semana. Lo normal para esta semana son unos 27 casos (INS).",
+    "fecha_deteccion": "2026-12-29",
     "municipios": [],
     "fuentes": [
       {
         "nombre": "Prensa",
         "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblo3ZHhpd2NtaFRQTHBtMDE2SkZ4WlhJNWdxZmlsTDdBa3F0bE9BWDAzZHROMUNZcDFDVUxnRE04SkJuVHBWLUJIRVVoUnlNOTUxY2NVMmZvSndEU1Z4ZHEtS3pYNFlqdlJnLXhUeWpzbTcyd1ZuUXBlbU9Laks1T1BwU0U0bVI3T2toQjNxMTFqcjNndW1pcjdCdFdzRHN2UFFZTjVjdlZmYU9mZU50enkzeHh5UG54QVIxQkJMNDluNU94X3VZeUdzX2g2Nm5aNVpBd1BlbnbSAfMBQVVfeXFMTUZJbU4zTFZMbVVwRFZNbjRGekJsWG1GRm95SkpPWWo3X25Ua0htakNpLWlUSndoUzhzUHNHNmxQYWZBam1paTZ2ajgzSGgybEV3cXd3NjFTUjJSSHZHckJjYWFCV0VvcnQ5MlVqR3hJQk45bTg3ckRCTkZQLWtzdkR4Tm8wN0VWSXFXQ2FpV01KQTNRcERpaGcwVHNLWGNxVThJTlZHNUEzcVdRdndrWW9CUG53VXBueHZHSUJMaV9rRVRNb2VQcGNiTGRyWEEtXzJsREY3Y1NuQWp0RGl5dE14d29sbWI4VmVMWmViSWVOUDdR?oc=5",
-        "fecha": "2026-12-25"
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemtJa3o5MTZmdUFsOE1nenAyZVp2ajVZTGJtVS02RGZKTmk5LS1Qb3kzUUU1NHU3a2c2ZlFpN0JBUlRYcldmZ0RYYWRPQzZubGMxdnpyQ2dzM1BZdjlBLVE5V2xnM0pTX0ltcXotMVl5a3E3V01kMEZxbjZzMW93cmxfeWVVbW8wa2ZIMDFrVVBwUTV0dzBUQ253bVl5MnhRMDR3cVJYM0xNenVxZEpLeDAzMTZxdw?oc=5",
+        "fecha": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "dengue-santander-2026-s53",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Santander",
+    "nivel": "alto",
+    "casos": null,
+    "esperado": 44,
+    "resumen": "2 fuente(s) reportan dengue en Santander esta semana. Lo normal para esta semana son unos 44 casos (INS).",
+    "fecha_deteccion": "2026-12-29",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxObUxjWUJLR0RxcWhCOEdGNVk3N1o4bEdmUlJ6aFVoLWpJbkRVU0RnR2JXSkI1b0RqTEdxbXFtX2RlWnYyWVJrVjBWMWkxQkZzLW9HYXpFbE0ya3p0RVBGbG4wcUNUNVVYS19pcC1rbHdSWWZmeTF6Vjl5WTRQUWZfVkNBeE1HOFJaOHFVWl9yTlQ5YlJuZ0dTNmVkMjZydHE1Z2lqZUFjMng1bWJlWnozSzRnUlRfWUdTY25xYWR0RF9tTmwtZEdlVFVqc3dwaFlfM29hbUdwZnBOVUlyVFhybw?oc=5",
+        "fecha": "2026-12-29"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZm1kSGp6OTd0Q0lnQV95X3dsR285bmtUeUlmOXh5S2xKV3gwQnpLMHVhS2g0TElWQXFlRVY1UW9pVlhXZC1hQ0lQMkR5cUQzLTJlbl9wRlVsby1rSWN0Y3Z6cmJvMmxkM2YwM0RzTklyeWtjVllPeUk5QjNQWlVIUVg0WDhMTmYtNFdKNW5iR2tDSXR6S0Y1ZDlaVlQ0RmZpME5FdkhoVHRDcVNmeWhUdVNIVEJjWlNMeS1RZXVJdy0tMDQ1QXFHRFg1dHFfQdIB4gFBVV95cUxOR3pRM3BnTmk0NVpuSVlJNjEza19kYmdUazRCYnM4SWlPMV9CWk1kelI4MmUwems4Nlo4bFl2aE14ODBUUzgxMDdydXNocXFZcEoyTEwyX3RZajNvOGhDSEZaREMwdzEtdkdZTEZjVEpCbjNSQ2QtNHcyODhmUDRXSURBem94bnE1eHdKT3hpZnNDQ2lxNlJQRnRXQ0NKckFyd0NRRHBmdXlvc3hUNUZIeFdHQWFrejM2TTZfWnVCM0lHVmVFMzdfM044a255M19zdUoxQlhqNm5ma1kwbVZIb3l3?oc=5",
+        "fecha": "2026-12-29"
       }
     ]
   },
@@ -25,9 +51,9 @@
     "tipo": "virus",
     "departamento": "Valle del Cauca",
     "nivel": "alto",
-    "casos": 1400,
+    "casos": 5200,
     "esperado": 22,
-    "resumen": "5 fuente(s) reportan dengue en Valle del Cauca esta semana. Lo normal para esta semana son unos 22 casos (INS).",
+    "resumen": "7 fuente(s) reportan dengue en Valle del Cauca esta semana. Lo normal para esta semana son unos 22 casos (INS).",
     "fecha_deteccion": "2026-12-28",
     "municipios": [
       "Cali"
@@ -62,6 +88,38 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeno5ektnY3p6Z1BTbnpCS0hFdWkycUNBTERiRjRXX3ZFN3ZvbFp2RXdTUWVlWThUZldEbV9QcTN4akFBcE96SnVETG1WTHRZcVNzN2JnOFZndk9GWlNySWdPM3NRd3Y2ZTBfOGd2cTM5YjQ1NGZ0bk5qalZWZlItTHp3?oc=5",
         "fecha": "2026-12-28"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQkhZbWZKdG5oeU5JOW10dWZqenVhMTN0QWhuRVY4V3Zlc3R4OWtGYmlyWXh5cWxNMHB4Y3Zmazd2WFR1QmZHT1h1ZTNmc2YzejJNQmR1ZmMwTVY3QTEtbEFhblBKdWJMUVozdEVuZVU0YU92NkhVMVZaVEVQa1lNSFByV1FBUXRlMlJ6QUZWUEJsQkhvSVZUbUh1dTBHSDNNaEp2NFY0Q0Y4SGtFLW4xYg?oc=5",
+        "fecha": "2026-12-29"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMFRkSnh0TExhdE5Id3kxckZyQ19hZTlzWWxJN1NtcjZpcVlzY0U3X1YwX3BiM25rcDNySlFja3JFR3ZVejhyY2lWRXdjTS1iZS1PVWNiWFB2VUx6VTZRVHktcjBPQk1vcGlFOGxaWEItRGd4Z2tKankydGs4dThXa1kxSEwzNUJFTEpycmVuLXdHWmgtbFVHc3ZuY1dXUXc?oc=5",
+        "fecha": "2026-12-29"
+      }
+    ]
+  },
+  {
+    "id": "fiebre-amarilla-tolima-2026-s53",
+    "patogeno": "Fiebre amarilla",
+    "tipo": "virus",
+    "departamento": "Tolima",
+    "nivel": "bajo",
+    "casos": 1,
+    "esperado": null,
+    "resumen": "1 fuente(s) reportan fiebre amarilla en Tolima esta semana.",
+    "fecha_deteccion": "2026-12-28",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPblo3ZHhpd2NtaFRQTHBtMDE2SkZ4WlhJNWdxZmlsTDdBa3F0bE9BWDAzZHROMUNZcDFDVUxnRE04SkJuVHBWLUJIRVVoUnlNOTUxY2NVMmZvSndEU1Z4ZHEtS3pYNFlqdlJnLXhUeWpzbTcyd1ZuUXBlbU9Laks1T1BwU0U0bVI3T2toQjNxMTFqcjNndW1pcjdCdFdzRHN2UFFZTjVjdlZmYU9mZU50enkzeHh5UG54QVIxQkJMNDluNU94X3VZeUdzX2g2Nm5aNVpBd1BlbnbSAfMBQVVfeXFMTUZJbU4zTFZMbVVwRFZNbjRGekJsWG1GRm95SkpPWWo3X25Ua0htakNpLWlUSndoUzhzUHNHNmxQYWZBam1paTZ2ajgzSGgybEV3cXd3NjFTUjJSSHZHckJjYWFCV0VvcnQ5MlVqR3hJQk45bTg3ckRCTkZQLWtzdkR4Tm8wN0VWSXFXQ2FpV01KQTNRcERpaGcwVHNLWGNxVThJTlZHNUEzcVdRdndrWW9CUG53VXBueHZHSUJMaV9rRVRNb2VQcGNiTGRyWEEtXzJsREY3Y1NuQWp0RGl5dE14d29sbWI4VmVMWmViSWVOUDdR?oc=5",
+        "fecha": "2026-12-25"
       }
     ]
   },
