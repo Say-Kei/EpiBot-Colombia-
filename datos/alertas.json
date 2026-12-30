@@ -1,26 +1,28 @@
 [
   {
-    "id": "dengue-cordoba-2026-s53",
+    "id": "dengue-tolima-2026-s53",
     "patogeno": "Dengue",
     "tipo": "virus",
-    "departamento": "Córdoba",
+    "departamento": "Tolima",
     "nivel": "alto",
-    "casos": 3,
+    "casos": 2580,
     "esperado": 27,
-    "resumen": "2 fuente(s) reportan dengue en Córdoba esta semana. Lo normal para esta semana son unos 27 casos (INS).",
-    "fecha_deteccion": "2026-12-29",
-    "municipios": [],
+    "resumen": "2 fuente(s) reportan dengue en Tolima esta semana. Lo normal para esta semana son unos 27 casos (INS).",
+    "fecha_deteccion": "2026-12-30",
+    "municipios": [
+      "Ibagué"
+    ],
     "fuentes": [
       {
         "nombre": "Prensa",
         "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemtJa3o5MTZmdUFsOE1nenAyZVp2ajVZTGJtVS02RGZKTmk5LS1Qb3kzUUU1NHU3a2c2ZlFpN0JBUlRYcldmZ0RYYWRPQzZubGMxdnpyQ2dzM1BZdjlBLVE5V2xnM0pTX0ltcXotMVl5a3E3V01kMEZxbjZzMW93cmxfeWVVbW8wa2ZIMDFrVVBwUTV0dzBUQ253bVl5MnhRMDR3cVJYM0xNenVxZEpLeDAzMTZxdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdzRmbmR2WVhxeV93TU5zR1dPTlB5VTBxenNRengtX3RmMXJTMWV0Z1YxdVdYYW1lUHVuakY0TlYyVFRaOXhualA0S18xcnVCOWZ1cHEyWGIwc1Z4R0E0aUFhbFZaQ0RGNFNLWFAyMUtIWlBsbXlWMDJzajR2NThUc2VhM1JpVFdQeHpGNjFUYmY2MzcxYjZfV2NEMGd4akJkM0o3b2VR0gGrAUFVX3lxTE1NekY5SWxfanJNYV82Yk1uTzFaMEtFRDBWcWRTX3haa3ZLVS1zNmsxTFo3YTFZRGJweVc1S1dPUkhQZEJYUVpVeTg3MGFoRjZqWl9vV0JSRHRnY19xTHZyZm9rN3o3VlQ2M1E3WUJ6a2tFYVVJVWN1SWVWdDRNUGV5ODRCZGlqUWNHeXBpMXJGUGw5STFQQkpBZ3ZGXy1nS2hoa1U2Mk5uM0hraw?oc=5",
         "fecha": "2026-12-29"
       },
       {
         "nombre": "Prensa",
         "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVE1JaEdyb2NIbVlQWGlFSFpyVFpjWm1vZzZjbkpDalJKbzBZNWk1dnlpbVJfS2xfdXdaYmdDNTVoOTNoUnhEaG9DSEx0b1djYU5zOUlCbUdheERBcFA4N1pNRTRHcXRhQVppRVRBY1ByVU81T2Z2WWQ2azFLczE1cEhfTC15RHE5NkNEaldXUXpoQzB5cHp1NWpRZThzOGVScVNIQ0dkUkNhYTQwMUxzU2Jwdw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeE4wQmlnMzhIdnBtR2cxV0hRUFR0ckNSUUxqeHF3ZXl6X1ZrZ1pLY3hEUmxZV0IxcVBJd0hjSTV6aXR3Sjcwb1ZaRG9fUEdxX2FQWl9vU0hJbzNGdmIyQ2FpWXUtYnVRV3dDd0ZMZS1EUldrRkxubWNjazNqLV9yVGxiMWo5TlBUTktVWEVFc09jWVljbDZVcGxYUmJrQlMwZEItN3lSX01JX1lJUTN2QklJdExOSzNtRFBpZEN4amtiQjJuZHJyRw?oc=5",
         "fecha": "2026-12-29"
       }
     ]
@@ -33,7 +35,7 @@
     "nivel": "alto",
     "casos": 10603,
     "esperado": 44,
-    "resumen": "4 fuente(s) reportan dengue en Santander esta semana. Lo normal para esta semana son unos 44 casos (INS).",
+    "resumen": "5 fuente(s) reportan dengue en Santander esta semana. Lo normal para esta semana son unos 44 casos (INS).",
     "fecha_deteccion": "2026-12-29",
     "municipios": [],
     "fuentes": [
@@ -59,6 +61,38 @@
         "nombre": "Prensa",
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2VJaVFJQ0VWMXEzY1FQdXVjRHlDbWJqZU02WlROSzdZT1U5ZXBieUdyUW9ETmh5cGgtbHpLX1RTNUJKNmR6TlBRWDNhMXE0a3RHRzRuSWc4WWFqLTI4ZXBZTkV2NWR6UGRXSXRyM3dqQW40dVc2UmxpbWpITGdBelFmd1lSYnVHUGItNWNvOUFKNkFmbkZWTWtDVThMeU9ORUFyRWcwamdhQ2hnc2lOVDZHdGRWam5fckhuTzF2TzlVS0ktQ3VRS3llM0VxdlE2LTNjbdIB4gFBVV95cUxOa0piYnRZLXBQV21NTmpJbDg4S3NfNlFOM3pMamZWdWthb2VaRHVXcE5DOTY3bXhoS3BfN0h3bDJRdmlPaFcxak4taW9OMDdWMXNfNmctVHRVVkhkTy1JMHdaaWZ4cUZpOUpXSVRuNHdjeTIzR3I0bHc2MWRSTC1EZm5rYzZvZlJ0VTlTdEZpQ0lOcHFPZ01YVDVLMW5fWVFwei1oTkJuYUdPNUNaRUpGaUFqWDQ3ZGFrYUVSR1pNaXVPUmNVRnZpYmhPRk5RbzNuWF9CVkRRcmV4VmljQU1UeGlB?oc=5",
+        "fecha": "2026-12-29"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHBvYUxqQVAxYnZUT0Z3bGNSajFOb25ENzZPZHhfem00ak9KbWt6bko5QlZ4R1NpTVFWcGZsX010bEQ2Qmg0djJZRUw2RUVXdjdjczc0Z2N3LWF5RUJGUnpYOVdoS0RqSWcxNkVMZVBpMTZLTmI1UjNmSklxd2JuZi1TVXg5bTd0NUdHdmxnT3paTmxwaUUwcA?oc=5",
+        "fecha": "2026-12-30"
+      }
+    ]
+  },
+  {
+    "id": "dengue-cordoba-2026-s53",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Córdoba",
+    "nivel": "alto",
+    "casos": 3,
+    "esperado": 27,
+    "resumen": "2 fuente(s) reportan dengue en Córdoba esta semana. Lo normal para esta semana son unos 27 casos (INS).",
+    "fecha_deteccion": "2026-12-29",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemtJa3o5MTZmdUFsOE1nenAyZVp2ajVZTGJtVS02RGZKTmk5LS1Qb3kzUUU1NHU3a2c2ZlFpN0JBUlRYcldmZ0RYYWRPQzZubGMxdnpyQ2dzM1BZdjlBLVE5V2xnM0pTX0ltcXotMVl5a3E3V01kMEZxbjZzMW93cmxfeWVVbW8wa2ZIMDFrVVBwUTV0dzBUQ253bVl5MnhRMDR3cVJYM0xNenVxZEpLeDAzMTZxdw?oc=5",
+        "fecha": "2026-12-29"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVE1JaEdyb2NIbVlQWGlFSFpyVFpjWm1vZzZjbkpDalJKbzBZNWk1dnlpbVJfS2xfdXdaYmdDNTVoOTNoUnhEaG9DSEx0b1djYU5zOUlCbUdheERBcFA4N1pNRTRHcXRhQVppRVRBY1ByVU81T2Z2WWQ2azFLczE1cEhfTC15RHE5NkNEaldXUXpoQzB5cHp1NWpRZThzOGVScVNIQ0dkUkNhYTQwMUxzU2Jwdw?oc=5",
         "fecha": "2026-12-29"
       }
     ]
