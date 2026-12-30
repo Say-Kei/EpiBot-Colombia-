@@ -4,10 +4,10 @@
     "patogeno": "Dengue",
     "tipo": "virus",
     "departamento": "Córdoba",
-    "nivel": "bajo",
-    "casos": 1,
+    "nivel": "alto",
+    "casos": 3,
     "esperado": 27,
-    "resumen": "1 fuente(s) reportan dengue en Córdoba esta semana. Lo normal para esta semana son unos 27 casos (INS).",
+    "resumen": "2 fuente(s) reportan dengue en Córdoba esta semana. Lo normal para esta semana son unos 27 casos (INS).",
     "fecha_deteccion": "2026-12-29",
     "municipios": [],
     "fuentes": [
@@ -15,6 +15,12 @@
         "nombre": "Prensa",
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQemtJa3o5MTZmdUFsOE1nenAyZVp2ajVZTGJtVS02RGZKTmk5LS1Qb3kzUUU1NHU3a2c2ZlFpN0JBUlRYcldmZ0RYYWRPQzZubGMxdnpyQ2dzM1BZdjlBLVE5V2xnM0pTX0ltcXotMVl5a3E3V01kMEZxbjZzMW93cmxfeWVVbW8wa2ZIMDFrVVBwUTV0dzBUQ253bVl5MnhRMDR3cVJYM0xNenVxZEpLeDAzMTZxdw?oc=5",
+        "fecha": "2026-12-29"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVE1JaEdyb2NIbVlQWGlFSFpyVFpjWm1vZzZjbkpDalJKbzBZNWk1dnlpbVJfS2xfdXdaYmdDNTVoOTNoUnhEaG9DSEx0b1djYU5zOUlCbUdheERBcFA4N1pNRTRHcXRhQVppRVRBY1ByVU81T2Z2WWQ2azFLczE1cEhfTC15RHE5NkNEaldXUXpoQzB5cHp1NWpRZThzOGVScVNIQ0dkUkNhYTQwMUxzU2Jwdw?oc=5",
         "fecha": "2026-12-29"
       }
     ]
@@ -25,9 +31,9 @@
     "tipo": "virus",
     "departamento": "Santander",
     "nivel": "alto",
-    "casos": null,
+    "casos": 10603,
     "esperado": 44,
-    "resumen": "2 fuente(s) reportan dengue en Santander esta semana. Lo normal para esta semana son unos 44 casos (INS).",
+    "resumen": "4 fuente(s) reportan dengue en Santander esta semana. Lo normal para esta semana son unos 44 casos (INS).",
     "fecha_deteccion": "2026-12-29",
     "municipios": [],
     "fuentes": [
@@ -41,6 +47,18 @@
         "nombre": "Prensa",
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZm1kSGp6OTd0Q0lnQV95X3dsR285bmtUeUlmOXh5S2xKV3gwQnpLMHVhS2g0TElWQXFlRVY1UW9pVlhXZC1hQ0lQMkR5cUQzLTJlbl9wRlVsby1rSWN0Y3Z6cmJvMmxkM2YwM0RzTklyeWtjVllPeUk5QjNQWlVIUVg0WDhMTmYtNFdKNW5iR2tDSXR6S0Y1ZDlaVlQ0RmZpME5FdkhoVHRDcVNmeWhUdVNIVEJjWlNMeS1RZXVJdy0tMDQ1QXFHRFg1dHFfQdIB4gFBVV95cUxOR3pRM3BnTmk0NVpuSVlJNjEza19kYmdUazRCYnM4SWlPMV9CWk1kelI4MmUwems4Nlo4bFl2aE14ODBUUzgxMDdydXNocXFZcEoyTEwyX3RZajNvOGhDSEZaREMwdzEtdkdZTEZjVEpCbjNSQ2QtNHcyODhmUDRXSURBem94bnE1eHdKT3hpZnNDQ2lxNlJQRnRXQ0NKckFyd0NRRHBmdXlvc3hUNUZIeFdHQWFrejM2TTZfWnVCM0lHVmVFMzdfM044a255M19zdUoxQlhqNm5ma1kwbVZIb3l3?oc=5",
+        "fecha": "2026-12-29"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wSFBFdURaTjlNR0RZQTl3SzQwbmtZWHgyTGkzYXpHODRLOTBZX0Q2OWRLNGkwdkg1RlpUWENXOUNLUG12a0hpNURQSFVlVUI3MmpyUTRjR0FQUFJVZVU0?oc=5",
+        "fecha": "2026-12-29"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa2VJaVFJQ0VWMXEzY1FQdXVjRHlDbWJqZU02WlROSzdZT1U5ZXBieUdyUW9ETmh5cGgtbHpLX1RTNUJKNmR6TlBRWDNhMXE0a3RHRzRuSWc4WWFqLTI4ZXBZTkV2NWR6UGRXSXRyM3dqQW40dVc2UmxpbWpITGdBelFmd1lSYnVHUGItNWNvOUFKNkFmbkZWTWtDVThMeU9ORUFyRWcwamdhQ2hnc2lOVDZHdGRWam5fckhuTzF2TzlVS0ktQ3VRS3llM0VxdlE2LTNjbdIB4gFBVV95cUxOa0piYnRZLXBQV21NTmpJbDg4S3NfNlFOM3pMamZWdWthb2VaRHVXcE5DOTY3bXhoS3BfN0h3bDJRdmlPaFcxak4taW9OMDdWMXNfNmctVHRVVkhkTy1JMHdaaWZ4cUZpOUpXSVRuNHdjeTIzR3I0bHc2MWRSTC1EZm5rYzZvZlJ0VTlTdEZpQ0lOcHFPZ01YVDVLMW5fWVFwei1oTkJuYUdPNUNaRUpGaUFqWDQ3ZGFrYUVSR1pNaXVPUmNVRnZpYmhPRk5RbzNuWF9CVkRRcmV4VmljQU1UeGlB?oc=5",
         "fecha": "2026-12-29"
       }
     ]
