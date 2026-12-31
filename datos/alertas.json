@@ -1,5 +1,45 @@
 [
   {
+    "id": "malaria-magdalena-2026-s53",
+    "patogeno": "Malaria",
+    "tipo": "parasito",
+    "departamento": "Magdalena",
+    "nivel": "alto",
+    "casos": 1,
+    "esperado": 0,
+    "resumen": "4 fuente(s) reportan malaria en Magdalena esta semana. Lo normal para esta semana son unos 0 casos (INS).",
+    "fecha_deteccion": "2026-12-31",
+    "municipios": [
+      "Santa Marta"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX29pVmdQV2dGd0NQMjNTNjg0LUJwTUtfSlFuS2UtYnFxTjZmTGctZkd3NEJWdXZGX2loUzNIemFCcTdHVE5nVGQtVlFPMkZPX1k2OEZPemZxaXhWV2h1SGNNSGJMYmx4M2h5Zm9YNG9XTjhBUWdqam9FUWZZbGVIeTd2ZzdsQmlEYWtyY0szdTlkRDVBTWlBTU9aX2tFOGt5bDBLY2R6bXZFSEpHcTl3?oc=5",
+        "fecha": "2026-12-30"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMW5VYS1nQ0NfTmdYTUkxc2NWQXdXLXQxcTIxSnZWT3NELWNYRk00Ui0yOFUyc0VuaE9zRHJ6MzlGSmhadm1SdTczRmVBS0lGQ2FYME5WSnVEYkRUTlp0ZFo5Wm1LbFlkV3hiQVhLMlBDbTEzZi1Sc056WE9uQVJ2Tmg2bXdJVVdMdVNMTkg4LUx1Z0RzbnJ0RXJUTFFnQjVFVkltY3U4UlBTOFM0Q3Y2N3dRNmF6RHMxTjBEYVkxeVQzU1pjX1dncdIB3AFBVV95cUxPRjAwRWxRUTBRbDdhX2xyWmpyZWtQcVZiaXZGcWxwOTRObUpUYTdGTk10ZkVRTmc4Q3F3TzJmUDNsMVVrN3Rsbm9TZkYwSzBKZ2RaUjNnajFuNmtvc1hyV3k1U3ZrZndaSWg4M0RfVnFlMFJ5c1VjUzRtY0FhTG1NTmkxb3hPTmVjMS1ZN3Mwb28wRTJGNEhrTTdZMEM1S2hpbjIxaE1FY1NxRjhYVldpajdmbEVzSXpFNDJ3V3BZN2FBZWVsN2M0SnMxU2VaTU5YMDNHX29NSk1lbjhE?oc=5",
+        "fecha": "2026-12-31"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTWk1WGc0M2tFdWpmVklXZVU1ZURBOTc2S0JSaXVUYVA5dG1ZSUt1U3hZSG5YOXJpam4yVGlWT3RTaFhmd25qRExjaHhSN2NIVzg4MFAwdkpVN293dGpIdV95MlVzN1JLdmt3WFNac2MtU1dPbFQ2d1AtYXlpWHl5Rjk3NlpuZWE5M21jd2ZBTmxXLWg2dG9LSDNRVzRVUWlv?oc=5",
+        "fecha": "2026-12-31"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNVHBJTUpyMExGSXNySFRqVUM4Q19lXzJxZ2ZPbGh0b0NKTHhPSmlKdlVxQzZyZERpZlpVeG4wbktpMUpRRl9hY3NwUi1jVEI5bE5sMXpOVjJDR2I3aUxRMXRuNldBdGpMd3VvbEM4MFYtd1lLRldDX1ZpUUN6aElnVThjaXRvd281MG5qSTIwVk1EQk0ybUxyNWNUWkJaQmV3V0ZjZmtIdjNMakhEbjdPdDFnOXJWbHhwTFEwX3pyOW9ZNVJuUnQzVVpvQzA1YVVWNk5IS3A5R3ZrclZfZk1fS2xBQ1Y3SlZ5YlQ1WDVhV0s5bVhWWGFHcy1FWkphdmRPR1BpRWdLRzN5OXhhZFJQcnAyTE0wQ05vWE5V0gGgAkFVX3lxTFBZbkpOdDNMejlLWkFfbnJ5YTJvRS01a3hEb3I1UlQ1MWVHamJIQmwwQWpfV0VDc0VZS0I5azJHR3dENW9zaVpIX2x5QlBHdkNrYVdQT2hLVGNXaW4xV2lHbVMtZTY2ZWwtRV9LQV9hWUdjVU9UZEM1RUZ5VW50U09LV1ZOQmtoeXU3TUViSTN2ekplSXd0QW1IdVNKSDdfbjdUMGFTb3dnSnlEZjU1WjN2bTEyUXQwcWlLVUxDenhVNm9MalFfX0ZZT1I4MjZRTEduV3N3b0NHd2l1UE9NbWFMQkVodThGNHFlZ1lPY0l2aFFvYnJJMmUtVGZ6SEd0TWVkakFwTUZsM3JaSEVXS2NlekFuamh6SHhQMjlCNC1UWQ?oc=5",
+        "fecha": "2026-12-31"
+      }
+    ]
+  },
+  {
     "id": "dengue-meta-2026-s53",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -15,28 +55,6 @@
         "nombre": "Prensa",
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRjdpb2xjSFZQdFdScE5WaVlhdnV2cUJfV3RVY1RTWTNxUWhsRkdWZ1ZMcUlMRmFNOHZrem9YNWtqa0NyWVQydVpBd0wxY1VEaWpPcG5iR2dkTkVBYnBJOUFlX1FqUFpLanNzcU4zT3NXNkh1azRIdDVZYlFGZDN1RkxKMUpmbnQ4Nk4zOWlSNDVXcjFqNFRFbFBfRXhIYThMSXlnV1pObU5ockFSTHl4X3JQMU10NHRjVXhTX0NiYmFvY0RLd2fSAc4BQVVfeXFMT2J6OFJzcm1CR0R5U3gyRnV2V2pHY0dCaFRxaTRtdXJabXBnNE1iRlBqRUZrSHhFRThuWHQ1dDQ1dTJ0aXh0NUdEQVhtLVhSeUgzQndWS1BxRVFUblpjeHJnQkZEMGI0eEZNbjUxWVB1NDhuODdzdkVFdDViemFLdXo3WWpGQmkwcTRiMmluNTBDSnZHbEozUzFvT0VuZ0s2WXE0N0hlOFFyVzVPckhrUjFVNmYxNEJFOFdQbVUyakJlTV93OTFPTUhzeFVwX1E?oc=5",
-        "fecha": "2026-12-30"
-      }
-    ]
-  },
-  {
-    "id": "malaria-magdalena-2026-s53",
-    "patogeno": "Malaria",
-    "tipo": "parasito",
-    "departamento": "Magdalena",
-    "nivel": "bajo",
-    "casos": null,
-    "esperado": 0,
-    "resumen": "1 fuente(s) reportan malaria en Magdalena esta semana. Lo normal para esta semana son unos 0 casos (INS).",
-    "fecha_deteccion": "2026-12-31",
-    "municipios": [
-      "Santa Marta"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX29pVmdQV2dGd0NQMjNTNjg0LUJwTUtfSlFuS2UtYnFxTjZmTGctZkd3NEJWdXZGX2loUzNIemFCcTdHVE5nVGQtVlFPMkZPX1k2OEZPemZxaXhWV2h1SGNNSGJMYmx4M2h5Zm9YNG9XTjhBUWdqam9FUWZZbGVIeTd2ZzdsQmlEYWtyY0szdTlkRDVBTWlBTU9aX2tFOGt5bDBLY2R6bXZFSEpHcTl3?oc=5",
         "fecha": "2026-12-30"
       }
     ]
