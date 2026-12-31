@@ -1,5 +1,47 @@
 [
   {
+    "id": "dengue-meta-2026-s53",
+    "patogeno": "Dengue",
+    "tipo": "virus",
+    "departamento": "Meta",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 45,
+    "resumen": "1 fuente(s) reportan dengue en Meta esta semana. Lo normal para esta semana son unos 45 casos (INS).",
+    "fecha_deteccion": "2026-12-31",
+    "municipios": [],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRjdpb2xjSFZQdFdScE5WaVlhdnV2cUJfV3RVY1RTWTNxUWhsRkdWZ1ZMcUlMRmFNOHZrem9YNWtqa0NyWVQydVpBd0wxY1VEaWpPcG5iR2dkTkVBYnBJOUFlX1FqUFpLanNzcU4zT3NXNkh1azRIdDVZYlFGZDN1RkxKMUpmbnQ4Nk4zOWlSNDVXcjFqNFRFbFBfRXhIYThMSXlnV1pObU5ockFSTHl4X3JQMU10NHRjVXhTX0NiYmFvY0RLd2fSAc4BQVVfeXFMT2J6OFJzcm1CR0R5U3gyRnV2V2pHY0dCaFRxaTRtdXJabXBnNE1iRlBqRUZrSHhFRThuWHQ1dDQ1dTJ0aXh0NUdEQVhtLVhSeUgzQndWS1BxRVFUblpjeHJnQkZEMGI0eEZNbjUxWVB1NDhuODdzdkVFdDViemFLdXo3WWpGQmkwcTRiMmluNTBDSnZHbEozUzFvT0VuZ0s2WXE0N0hlOFFyVzVPckhrUjFVNmYxNEJFOFdQbVUyakJlTV93OTFPTUhzeFVwX1E?oc=5",
+        "fecha": "2026-12-30"
+      }
+    ]
+  },
+  {
+    "id": "malaria-magdalena-2026-s53",
+    "patogeno": "Malaria",
+    "tipo": "parasito",
+    "departamento": "Magdalena",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 0,
+    "resumen": "1 fuente(s) reportan malaria en Magdalena esta semana. Lo normal para esta semana son unos 0 casos (INS).",
+    "fecha_deteccion": "2026-12-31",
+    "municipios": [
+      "Santa Marta"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOX29pVmdQV2dGd0NQMjNTNjg0LUJwTUtfSlFuS2UtYnFxTjZmTGctZkd3NEJWdXZGX2loUzNIemFCcTdHVE5nVGQtVlFPMkZPX1k2OEZPemZxaXhWV2h1SGNNSGJMYmx4M2h5Zm9YNG9XTjhBUWdqam9FUWZZbGVIeTd2ZzdsQmlEYWtyY0szdTlkRDVBTWlBTU9aX2tFOGt5bDBLY2R6bXZFSEpHcTl3?oc=5",
+        "fecha": "2026-12-30"
+      }
+    ]
+  },
+  {
     "id": "dengue-tolima-2026-s53",
     "patogeno": "Dengue",
     "tipo": "virus",
@@ -35,7 +77,7 @@
     "nivel": "alto",
     "casos": 10603,
     "esperado": 44,
-    "resumen": "5 fuente(s) reportan dengue en Santander esta semana. Lo normal para esta semana son unos 44 casos (INS).",
+    "resumen": "6 fuente(s) reportan dengue en Santander esta semana. Lo normal para esta semana son unos 44 casos (INS).",
     "fecha_deteccion": "2026-12-29",
     "municipios": [],
     "fuentes": [
@@ -67,6 +109,12 @@
         "nombre": "Prensa",
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbHBvYUxqQVAxYnZUT0Z3bGNSajFOb25ENzZPZHhfem00ak9KbWt6bko5QlZ4R1NpTVFWcGZsX010bEQ2Qmg0djJZRUw2RUVXdjdjczc0Z2N3LWF5RUJGUnpYOVdoS0RqSWcxNkVMZVBpMTZLTmI1UjNmSklxd2JuZi1TVXg5bTd0NUdHdmxnT3paTmxwaUUwcA?oc=5",
+        "fecha": "2026-12-30"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPXzdnNFd6UjJqbW05a1p3VlVrZXRlVW5UTXBpUk1kNE81TU1ibHg0N2hoM2ZnY2tNS2dtaHhDX1NIRlBmaEs5TlhIdTZiQzV5Yk1CblhhTUh3UEVKLTZfLS1uQ19OajRmakM4c1pna3NaTDNzS1JRVmcwbEM4X1RwU0ExVUszLWQ5VFQ0R0E5UmF0NjBmUHhkaHA5eG03bDVzUlN2SFpfQTRqQ0I2bjNzemZrNnRFUDl2SnZkalh1ZDZoeVlXVHVBdWQwa0Z5N1g0MzJaN2ZrUdIB1wFBVV95cUxORTFGdVBodFFrTVlsQi01cFM1QjhNVnUzTTN1NFpHd3ZoM3lDOHBlbC1fR0llZFFMRG53ZnNRUjhUZHdDSTByTlE1UlRTV1NzbWdQZmh6XzN5djFEWHBpcTd1ZW9nNm82U1FIT1FUWGo1QVpxUXR2SWhwRTNHUG9FMGpRVFlQNXpoQ1lGQV9qcjdJdDNRWW0tSC1wU2Q4TnFMQWh3M21TOU9CYjBCanE5eE5mb0gzbDAzZURWbWt5VTczcHZQdWo2TkNnNTlDOE14Vl8xZldfZw?oc=5",
         "fecha": "2026-12-30"
       }
     ]
@@ -105,7 +153,7 @@
     "nivel": "alto",
     "casos": 5200,
     "esperado": 22,
-    "resumen": "7 fuente(s) reportan dengue en Valle del Cauca esta semana. Lo normal para esta semana son unos 22 casos (INS).",
+    "resumen": "8 fuente(s) reportan dengue en Valle del Cauca esta semana. Lo normal para esta semana son unos 22 casos (INS).",
     "fecha_deteccion": "2026-12-28",
     "municipios": [
       "Cali"
@@ -152,6 +200,12 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMFRkSnh0TExhdE5Id3kxckZyQ19hZTlzWWxJN1NtcjZpcVlzY0U3X1YwX3BiM25rcDNySlFja3JFR3ZVejhyY2lWRXdjTS1iZS1PVWNiWFB2VUx6VTZRVHktcjBPQk1vcGlFOGxaWEItRGd4Z2tKankydGs4dThXa1kxSEwzNUJFTEpycmVuLXdHWmgtbFVHc3ZuY1dXUXc?oc=5",
         "fecha": "2026-12-29"
+      },
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdmJMbEUtWlpTZFFfMnZMbmdiZENrQzRTUGh2aHBiSWJvWW1oMEtoS1dWQTc2VlRrQUhpdE5EYUU3WVlQYnloLWkzdVJNQlBqbl8zTWU0Z0Rpc3YwUUx1STRlV21HUHRIcHFYNld5czBXdkRsQlJ2alJqN1R0TktKYm5nZEVtd0tPS0hOaVZNc29SUmdTempicFBQU2VLNWFaM1BsZDNLRm9zVzZ4bFBvMDdkRWhFNmJHUFdiMmZNbFRuVGNsX0VCLU5HakQ1TC1qUWc?oc=5",
+        "fecha": "2026-12-30"
       }
     ]
   },
@@ -705,28 +759,6 @@
         "tipo": "temprana",
         "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNRWRiVlVjS3RCSXluM2lfeGhXYzdDNnRWMW03UWVnSHhsc2pvTm1PUi10U3VsMEhDYjFYdFhhMTNSVEZfMlBSckJRbURlWVk2WHNSQWl4dUFXbjlLQ2U4bV84TUtXUE9kd3hqb3JIQndtdlRpOFo2N0FQbXdPbkc4MlF0ZlladnFCcksxVEtac0pWYTJOY09GOTZEMjJuOFU1QnJYNG1idkxSWEtJU2duX05VNmRXeS1MVk9PdzZnRWdZSUdFYUV3ZEYxNHNocjh0UmFicHAwSjZMOWszMl9vcG1nbUpDc0JxZU5NRjJhVlU?oc=5",
         "fecha": "2026-11-30"
-      }
-    ]
-  },
-  {
-    "id": "dengue-magdalena-2026-s49",
-    "patogeno": "Dengue",
-    "tipo": "virus",
-    "departamento": "Magdalena",
-    "nivel": "bajo",
-    "casos": null,
-    "esperado": 144,
-    "resumen": "1 fuente(s) reportan dengue en Magdalena esta semana. Lo normal para esta semana son unos 144 casos (INS).",
-    "fecha_deteccion": "2026-11-30",
-    "municipios": [
-      "Tenerife"
-    ],
-    "fuentes": [
-      {
-        "nombre": "Prensa",
-        "tipo": "temprana",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVXNFMEdNd0ZnSXJFdnhBc1lYY3pucU9veHZCcGM3dEUxc2FMSnJ0dEgtWWxQN05iWXV2WnllRHJ0RHQ0T1p0T2JMZmJxemU1NHZRbnR6V3ZzbmllYUJEdGhLeHFFTDNPX2F4dDNRTjNyU1NUX3A2U1hPbU9aLVlTQ0JxNU1JUnhsZnkwZllWbHhMLWVaRmxaWnJMeF9Ba1M3SHE1VUtHOXVfYWZJRk9tS1RsVlhoVWY5N0hIMA?oc=5",
-        "fecha": "2026-11-13"
       }
     ]
   }
