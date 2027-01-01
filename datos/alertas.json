@@ -1,5 +1,27 @@
 [
   {
+    "id": "malaria-bolivar-2026-s53",
+    "patogeno": "Malaria",
+    "tipo": "parasito",
+    "departamento": "Bolívar",
+    "nivel": "bajo",
+    "casos": null,
+    "esperado": 7,
+    "resumen": "1 fuente(s) reportan malaria en Bolívar esta semana. Lo normal para esta semana son unos 7 casos (INS).",
+    "fecha_deteccion": "2027-01-01",
+    "municipios": [
+      "Cartagena"
+    ],
+    "fuentes": [
+      {
+        "nombre": "Prensa",
+        "tipo": "temprana",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMHcyS3ZFdUhnQS0zR1hhM1M5VVRTRVJLbzBnNXJodS1lV1Vkdm12U3FMdmpseGxsOEVfU1BnN001cm9XbDVhZUFXS09WWm83bzRyX08yWHlIb0Z1ckpHem5ZVTJ3bGNudXNlNzJKXzYyM0R1VmN3Uk52YWdpNGVDZWk0X0tCVFA1SzZNSElQNGNEeU1SMkR4TWM2a0hLMGFId09TTVYzWmtldzNLTFR5Q9IBtgFBVV95cUxNRFp3R2lCSFlCdU5tWW9lVEZIekdpQkxVTTV0UHpEczNPZ0djTF9NLTNuQ0U1Sl9LQ2VGX0NXZ3BRUXhlNWZYR1FIUEozdVVwbzJERU5DRUJ5TFRoSlU2UV9wMzczVEJmRWpQakQybHI4TzVBbjgyTEE3eTFvT3REVGIwOEV6OTl0c3lYYXpOWkxqbXE4NzVERkQyOElVZktXbkxjMVVTWjR4cUhjZ0kwMUtrclRldw?oc=5",
+        "fecha": "2026-12-09"
+      }
+    ]
+  },
+  {
     "id": "malaria-magdalena-2026-s53",
     "patogeno": "Malaria",
     "tipo": "parasito",
